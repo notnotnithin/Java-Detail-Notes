@@ -1,6 +1,6 @@
 # Java – Detailed Notes
 
-Detailed, topic-by-topic notes on Java — from OOPs fundamentals and JVM internals through collections, streams, multithreading, modern language features (Java 14–21) and file I/O.
+Detailed, topic-by-topic notes on Java - from OOPs fundamentals and JVM internals through collections, streams, multithreading, modern language features (Java 14–21) and file I/O.
 
 Each note explains the concept, shows code examples, compares related ideas in tables, and ends sections with a plain-language **"In simple words"** summary. Many notes include diagrams.
 
