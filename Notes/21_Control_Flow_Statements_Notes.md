@@ -1,7 +1,7 @@
 # Control Flow Statements in Java (Java #21)
 
 <!-- nav -->
-⬅ [20 Operators in Java](20_Operators_Notes.md) · [Index](00_Java_Index.md) · [22–23–24 Java Collections Framework – Part 1, 2 and 3](22_23_24_Collections_Framework_Notes.md) ➡
+⬅ [20 Operators in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/20_Operators_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [22–23–24 Java Collections Framework – Part 1, 2 and 3](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/22_23_24_Collections_Framework_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1C8YexhwkW_Z11g4mqbqhNoQROFvK3pqm/view?usp=drive_link
@@ -404,7 +404,7 @@ public class Main {
 }
 ```
 
-(Switch expressions are covered in more detail in [42 Switch Expression](42_Switch_Expression_Notes.md).)
+(Switch expressions are covered in more detail in [42 Switch Expression](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/42_Switch_Expression_Notes.md).)
 
 # Part B – Iterative statements
 
@@ -584,5 +584,5 @@ public class Main {
 ---
 
 <!-- nav -->
-⬅ [20 Operators in Java](20_Operators_Notes.md) · [Index](00_Java_Index.md) · [22–23–24 Java Collections Framework – Part 1, 2 and 3](22_23_24_Collections_Framework_Notes.md) ➡
+⬅ [20 Operators in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/20_Operators_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [22–23–24 Java Collections Framework – Part 1, 2 and 3](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/22_23_24_Collections_Framework_Notes.md) ➡
 <!-- nav -->

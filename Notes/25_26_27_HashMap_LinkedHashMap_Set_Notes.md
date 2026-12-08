@@ -1,12 +1,12 @@
 # HashMap, LinkedHashMap, TreeMap and Set (Java #25, #26, #27)
 
 <!-- nav -->
-⬅ [22–23–24 Java Collections Framework – Part 1, 2 and 3](22_23_24_Collections_Framework_Notes.md) · [Index](00_Java_Index.md) · [28 Streams in Java 8](28_Streams_Notes.md) ➡
+⬅ [22–23–24 Java Collections Framework – Part 1, 2 and 3](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/22_23_24_Collections_Framework_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [28 Streams in Java 8](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/28_Streams_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1gzU1W6i_KW8RLy4vVCFqQX5Wac_3tx3j/view?usp=drive_link
 
-Continues from [22–24 Collections Framework](22_23_24_Collections_Framework_Notes.md).
+Continues from [22–24 Collections Framework](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/22_23_24_Collections_Framework_Notes.md).
 
 # Part 1 – Map
 
@@ -486,5 +486,5 @@ public class SetExample2 {
 ---
 
 <!-- nav -->
-⬅ [22–23–24 Java Collections Framework – Part 1, 2 and 3](22_23_24_Collections_Framework_Notes.md) · [Index](00_Java_Index.md) · [28 Streams in Java 8](28_Streams_Notes.md) ➡
+⬅ [22–23–24 Java Collections Framework – Part 1, 2 and 3](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/22_23_24_Collections_Framework_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [28 Streams in Java 8](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/28_Streams_Notes.md) ➡
 <!-- nav -->

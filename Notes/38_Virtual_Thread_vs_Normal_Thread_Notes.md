@@ -1,7 +1,7 @@
 # ThreadLocal and Virtual Thread vs Platform Thread (Java #38)
 
 <!-- nav -->
-⬅ [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) · [Index](00_Java_Index.md) · [39 Project Lombok](39_Project_Lombok_Notes.md) ➡
+⬅ [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [39 Project Lombok](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/39_Project_Lombok_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1hw87Y-up_1wvZL4lRLgv4T2b3k5K8zhZ/view?usp=drive_link
@@ -146,5 +146,5 @@ With 10,000 platform threads this would be slow and heavy. With virtual threads,
 ---
 
 <!-- nav -->
-⬅ [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) · [Index](00_Java_Index.md) · [39 Project Lombok](39_Project_Lombok_Notes.md) ➡
+⬅ [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [39 Project Lombok](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/39_Project_Lombok_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Multithreading – Part 9: Shutdown and Scheduled ThreadPool (Java #37)
 
 <!-- nav -->
-⬅ [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](36_Multithreading_Part8_ForkJoin_Pool_Notes.md) · [Index](00_Java_Index.md) · [38 ThreadLocal and Virtual Thread vs Platform Thread](38_Virtual_Thread_vs_Normal_Thread_Notes.md) ➡
+⬅ [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/36_Multithreading_Part8_ForkJoin_Pool_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [38 ThreadLocal and Virtual Thread vs Platform Thread](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/38_Virtual_Thread_vs_Normal_Thread_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1vZZU-zUBxp603rRsZOmxottQYsA-W443/view?usp=drive_link
@@ -112,5 +112,5 @@ s.shutdown();
 ---
 
 <!-- nav -->
-⬅ [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](36_Multithreading_Part8_ForkJoin_Pool_Notes.md) · [Index](00_Java_Index.md) · [38 ThreadLocal and Virtual Thread vs Platform Thread](38_Virtual_Thread_vs_Normal_Thread_Notes.md) ➡
+⬅ [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/36_Multithreading_Part8_ForkJoin_Pool_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [38 ThreadLocal and Virtual Thread vs Platform Thread](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/38_Virtual_Thread_vs_Normal_Thread_Notes.md) ➡
 <!-- nav -->

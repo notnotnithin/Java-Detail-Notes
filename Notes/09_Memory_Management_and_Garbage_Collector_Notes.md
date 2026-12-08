@@ -1,7 +1,7 @@
 # Java Memory Management and Garbage Collector (Java #9)
 
 <!-- nav -->
-⬅ [07–08 Methods and Constructors in Java](07_08_Methods_and_Constructors_Notes.md) · [Index](00_Java_Index.md) · [10–11 Classes and Generic Classes in Java](10_11_Classes_and_Generic_Classes_Notes.md) ➡
+⬅ [07–08 Methods and Constructors in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/07_08_Methods_and_Constructors_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [10–11 Classes and Generic Classes in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/10_11_Classes_and_Generic_Classes_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1VLbaVl69r9FlKw2q_nI4qS6mlGx1t9Js/view?usp=drive_link
@@ -254,5 +254,5 @@ java -Xlog:gc MyApp               # print GC activity (Java 9+)
 ---
 
 <!-- nav -->
-⬅ [07–08 Methods and Constructors in Java](07_08_Methods_and_Constructors_Notes.md) · [Index](00_Java_Index.md) · [10–11 Classes and Generic Classes in Java](10_11_Classes_and_Generic_Classes_Notes.md) ➡
+⬅ [07–08 Methods and Constructors in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/07_08_Methods_and_Constructors_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [10–11 Classes and Generic Classes in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/10_11_Classes_and_Generic_Classes_Notes.md) ➡
 <!-- nav -->

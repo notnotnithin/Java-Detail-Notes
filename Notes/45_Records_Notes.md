@@ -1,7 +1,7 @@
 # Java 16: Records (Java #45)
 
 <!-- nav -->
-⬅ [44 Java 21: Pattern Matching for Switch](44_Pattern_Matching_Switch_Notes.md) · [Index](00_Java_Index.md) · [46 Java 15: Text Blocks](46_Text_Blocks_Notes.md) ➡
+⬅ [44 Java 21: Pattern Matching for Switch](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/44_Pattern_Matching_Switch_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [46 Java 15: Text Blocks](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/46_Text_Blocks_Notes.md) ➡
 <!-- nav -->
 
 Source: https://1drv.ms/o/c/6b364628c29feb52/IgBJQS9wVkkaRI78ISwP-lLlAfGEeBDYaF6j_APJuTQmUmQ
@@ -42,7 +42,7 @@ userObj1.getAge();
 
 One thing we can easily notice is: **lots of boilerplate code (just for a basic immutable POJO class).** That is where **Java 16 Records** come into the picture.
 
-**But wait:** Lombok already reduces some of it ([39 Project Lombok](39_Project_Lombok_Notes.md)): `@Getter` and `@Setter`, `@EqualsAndHashCode`, `@AllArgsConstructor`, `@ToString`, and `@Value` for an immutable class. **Then why do we need a record?** The answer comes at the end of this note, after we understand how records work.
+**But wait:** Lombok already reduces some of it ([39 Project Lombok](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/39_Project_Lombok_Notes.md)): `@Getter` and `@Setter`, `@EqualsAndHashCode`, `@AllArgsConstructor`, `@ToString`, and `@Value` for an immutable class. **Then why do we need a record?** The answer comes at the end of this note, after we understand how records work.
 
 ## 2. Records
 
@@ -262,7 +262,7 @@ public record User(String name, int age) {
 
 ## 4. Nested records
 
-Nested records are very much similar to nested classes ([10–11 Classes and Generic Classes](10_11_Classes_and_Generic_Classes_Notes.md)) but with **1 minor change**.
+Nested records are very much similar to nested classes ([10–11 Classes and Generic Classes](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/10_11_Classes_and_Generic_Classes_Notes.md)) but with **1 minor change**.
 
 - In records we can also create nested records, which can be `private` / `protected` / `public` like nested classes.
 - The only difference: in a record, **only static nested records are possible**, and non-static nested records are not possible.
@@ -377,9 +377,9 @@ Output: `myName (27) lives at cityName, stateName`
 
 ## 6. Then why do we need a record when Lombok exists?
 
-- Lombok is a **third party library** that generates code during compilation, and needs the jar and the IDE plugin ([39 Project Lombok](39_Project_Lombok_Notes.md)). A record is **part of the language itself**, with no library and no setup.
+- Lombok is a **third party library** that generates code during compilation, and needs the jar and the IDE plugin ([39 Project Lombok](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/39_Project_Lombok_Notes.md)). A record is **part of the language itself**, with no library and no setup.
 - A record is a **transparent data carrier** by design: the header is the complete description of the state, and it is always immutable. A Lombok class can still hold extra fields, setters or mutable state.
-- Records are understood by the language features around them: **pattern matching** (`instanceof` and `switch`, see [43](43_Pattern_Matching_instanceof_Notes.md) and [44](44_Pattern_Matching_Switch_Notes.md)), sealed hierarchies ([41](41_Sealed_Classes_Notes.md)) and serialization.
+- Records are understood by the language features around them: **pattern matching** (`instanceof` and `switch`, see [43](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/43_Pattern_Matching_instanceof_Notes.md) and [44](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/44_Pattern_Matching_Switch_Notes.md)), sealed hierarchies ([41](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/41_Sealed_Classes_Notes.md)) and serialization.
 
 ## 7. Runnable demo (Java 16 or later)
 
@@ -473,5 +473,5 @@ myName (27) lives at cityName, stateName
 ---
 
 <!-- nav -->
-⬅ [44 Java 21: Pattern Matching for Switch](44_Pattern_Matching_Switch_Notes.md) · [Index](00_Java_Index.md) · [46 Java 15: Text Blocks](46_Text_Blocks_Notes.md) ➡
+⬅ [44 Java 21: Pattern Matching for Switch](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/44_Pattern_Matching_Switch_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [46 Java 15: Text Blocks](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/46_Text_Blocks_Notes.md) ➡
 <!-- nav -->

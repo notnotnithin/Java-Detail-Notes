@@ -1,7 +1,7 @@
 # Java Reflection (Java #17)
 
 <!-- nav -->
-⬅ [16 Functional Interface and Lambda Expression](16_Functional_Interface_and_Lambda_Notes.md) · [Index](00_Java_Index.md) · [18 Annotations in Java](18_Annotations_Notes.md) ➡
+⬅ [16 Functional Interface and Lambda Expression](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/16_Functional_Interface_and_Lambda_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [18 Annotations in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/18_Annotations_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1cxxPVU7NrOr_TChkIXE1C7khli31UlIf/view?usp=drive_link
@@ -366,7 +366,7 @@ public class Main {
 
 Methods available on a `Constructor`: `getName()`, `getDeclaringClass()`, `getModifiers()`, `getParameterCount()`, `getParameterTypes()`, `getParameters()`, `getExceptionTypes()`, `getAnnotation(...)`, `getDeclaredAnnotations()`, `newInstance(...)`, `setAccessible(...)` etc.
 
-**Note:** this is the reason a private-constructor singleton can be broken with reflection (see [12–13 Singleton](12_13_Enum_POJO_Singleton_Immutable_Notes.md)); an enum singleton cannot be broken this way.
+**Note:** this is the reason a private-constructor singleton can be broken with reflection (see [12–13 Singleton](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/12_13_Enum_POJO_Singleton_Immutable_Notes.md)); an enum singleton cannot be broken this way.
 
 ## 7. One complete runnable example
 
@@ -423,5 +423,5 @@ public class ReflectionDemo {
 ---
 
 <!-- nav -->
-⬅ [16 Functional Interface and Lambda Expression](16_Functional_Interface_and_Lambda_Notes.md) · [Index](00_Java_Index.md) · [18 Annotations in Java](18_Annotations_Notes.md) ➡
+⬅ [16 Functional Interface and Lambda Expression](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/16_Functional_Interface_and_Lambda_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [18 Annotations in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/18_Annotations_Notes.md) ➡
 <!-- nav -->

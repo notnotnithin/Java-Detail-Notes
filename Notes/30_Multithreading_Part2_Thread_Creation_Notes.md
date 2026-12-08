@@ -1,7 +1,7 @@
 # Multithreading – Part 2: Thread Creation (Java #30)
 
 <!-- nav -->
-⬅ [29 Multithreading – Part 1: Process vs Threads](29_Multithreading_Part1_Process_vs_Threads_Notes.md) · [Index](00_Java_Index.md) · [31 Multithreading – Part 3: Thread Joining](31_Multithreading_Part3_Thread_Joining_Notes.md) ➡
+⬅ [29 Multithreading – Part 1: Process vs Threads](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/29_Multithreading_Part1_Process_vs_Threads_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [31 Multithreading – Part 3: Thread Joining](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/31_Multithreading_Part3_Thread_Joining_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1IA_6vfEvBopFBEH5ubOMPEC1I632KaMM/view?usp=drive_link
@@ -367,5 +367,5 @@ public class ProducerConsumerDemo {
 ---
 
 <!-- nav -->
-⬅ [29 Multithreading – Part 1: Process vs Threads](29_Multithreading_Part1_Process_vs_Threads_Notes.md) · [Index](00_Java_Index.md) · [31 Multithreading – Part 3: Thread Joining](31_Multithreading_Part3_Thread_Joining_Notes.md) ➡
+⬅ [29 Multithreading – Part 1: Process vs Threads](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/29_Multithreading_Part1_Process_vs_Threads_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [31 Multithreading – Part 3: Thread Joining](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/31_Multithreading_Part3_Thread_Joining_Notes.md) ➡
 <!-- nav -->

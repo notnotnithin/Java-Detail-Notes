@@ -1,7 +1,7 @@
 # Exception Handling in Java (Java #19)
 
 <!-- nav -->
-⬅ [18 Annotations in Java](18_Annotations_Notes.md) · [Index](00_Java_Index.md) · [20 Operators in Java](20_Operators_Notes.md) ➡
+⬅ [18 Annotations in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/18_Annotations_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [20 Operators in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/20_Operators_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1-J8ppiadzHsgBEJuFOCEVFsOFA5GbeGL/view?usp=drive_link
@@ -516,5 +516,5 @@ public class ExceptionDemo {
 ---
 
 <!-- nav -->
-⬅ [18 Annotations in Java](18_Annotations_Notes.md) · [Index](00_Java_Index.md) · [20 Operators in Java](20_Operators_Notes.md) ➡
+⬅ [18 Annotations in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/18_Annotations_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [20 Operators in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/20_Operators_Notes.md) ➡
 <!-- nav -->

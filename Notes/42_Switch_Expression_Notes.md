@@ -1,12 +1,12 @@
 # Java 14: Switch Expression and Enhancements (Java #42)
 
 <!-- nav -->
-⬅ [41 Java 17: Sealed Classes and Interfaces](41_Sealed_Classes_Notes.md) · [Index](00_Java_Index.md) · [43 Java 16: Pattern Matching for instanceof](43_Pattern_Matching_instanceof_Notes.md) ➡
+⬅ [41 Java 17: Sealed Classes and Interfaces](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/41_Sealed_Classes_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [43 Java 16: Pattern Matching for instanceof](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/43_Pattern_Matching_instanceof_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/17jEt2f60PahuVWqU-kipke-itwJCrcA0/view?usp=drive_link
 
-We have already covered the switch statement in [21 Control Flow Statements](21_Control_Flow_Statements_Notes.md). Here we see what Java 14 changed.
+We have already covered the switch statement in [21 Control Flow Statements](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/21_Control_Flow_Statements_Notes.md). Here we see what Java 14 changed.
 
 ## 1. The classic way of writing a switch statement
 
@@ -444,5 +444,5 @@ Weekend
 ---
 
 <!-- nav -->
-⬅ [41 Java 17: Sealed Classes and Interfaces](41_Sealed_Classes_Notes.md) · [Index](00_Java_Index.md) · [43 Java 16: Pattern Matching for instanceof](43_Pattern_Matching_instanceof_Notes.md) ➡
+⬅ [41 Java 17: Sealed Classes and Interfaces](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/41_Sealed_Classes_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [43 Java 16: Pattern Matching for instanceof](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/43_Pattern_Matching_instanceof_Notes.md) ➡
 <!-- nav -->

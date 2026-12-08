@@ -1,12 +1,12 @@
 # Multithreading – Part 4: Locks and Condition (Java #32)
 
 <!-- nav -->
-⬅ [31 Multithreading – Part 3: Thread Joining](31_Multithreading_Part3_Thread_Joining_Notes.md) · [Index](00_Java_Index.md) · [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) ➡
+⬅ [31 Multithreading – Part 3: Thread Joining](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/31_Multithreading_Part3_Thread_Joining_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1LOjJ_lMzOhF2ebY6aiXf2i5voqSM_0sv/view?usp=drive_link
 
-(Part 3, Thread Joining, is in [31 Thread Joining](31_Multithreading_Part3_Thread_Joining_Notes.md).)
+(Part 3, Thread Joining, is in [31 Thread Joining](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/31_Multithreading_Part3_Thread_Joining_Notes.md).)
 
 Locks in `java.util.concurrent`: `ReentrantLock`, `ReadWriteLock`, `StampedLock`, `Semaphore`, and `Condition`.
 
@@ -380,5 +380,5 @@ public class ConditionDemo {
 ---
 
 <!-- nav -->
-⬅ [31 Multithreading – Part 3: Thread Joining](31_Multithreading_Part3_Thread_Joining_Notes.md) · [Index](00_Java_Index.md) · [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) ➡
+⬅ [31 Multithreading – Part 3: Thread Joining](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/31_Multithreading_Part3_Thread_Joining_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) ➡
 <!-- nav -->

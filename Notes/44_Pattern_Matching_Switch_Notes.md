@@ -1,12 +1,12 @@
 # Java 21: Pattern Matching for Switch (Java #44)
 
 <!-- nav -->
-⬅ [43 Java 16: Pattern Matching for instanceof](43_Pattern_Matching_instanceof_Notes.md) · [Index](00_Java_Index.md) · [45 Java 16: Records](45_Records_Notes.md) ➡
+⬅ [43 Java 16: Pattern Matching for instanceof](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/43_Pattern_Matching_instanceof_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [45 Java 16: Records](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/45_Records_Notes.md) ➡
 <!-- nav -->
 
 Source: https://1drv.ms/o/c/6b364628c29feb52/IgBJQS9wVkkaRI78ISwP-lLlAfGEeBDYaF6j_APJuTQmUmQ
 
-We have already covered the switch statement in [21 Control Flow Statements](21_Control_Flow_Statements_Notes.md) and the Java 14 changes in [42 Switch Expression](42_Switch_Expression_Notes.md).
+We have already covered the switch statement in [21 Control Flow Statements](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/21_Control_Flow_Statements_Notes.md) and the Java 14 changes in [42 Switch Expression](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/42_Switch_Expression_Notes.md).
 
 ## 1. Supported data types
 
@@ -64,7 +64,7 @@ switch (obj) {
 }
 ```
 
-Internally it might be doing something similar to what pattern matching of `instanceof` does ([43 Pattern Matching for instanceof](43_Pattern_Matching_instanceof_Notes.md)):
+Internally it might be doing something similar to what pattern matching of `instanceof` does ([43 Pattern Matching for instanceof](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/43_Pattern_Matching_instanceof_Notes.md)):
 
 ```java
 if (obj instanceof String s) {
@@ -359,10 +359,10 @@ circle
 HelloWorld
 ```
 
-**In simple words:** the new switch can look at the **type** of an object and give you the casted variable in one go (`case String s`), add a condition with `when`, and (with a sealed type, see [41 Sealed Classes](41_Sealed_Classes_Notes.md)) the compiler can check you covered every subtype. Put the specific types first and the general type last, and add `case null` if null is possible.
+**In simple words:** the new switch can look at the **type** of an object and give you the casted variable in one go (`case String s`), add a condition with `when`, and (with a sealed type, see [41 Sealed Classes](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/41_Sealed_Classes_Notes.md)) the compiler can check you covered every subtype. Put the specific types first and the general type last, and add `case null` if null is possible.
 
 ---
 
 <!-- nav -->
-⬅ [43 Java 16: Pattern Matching for instanceof](43_Pattern_Matching_instanceof_Notes.md) · [Index](00_Java_Index.md) · [45 Java 16: Records](45_Records_Notes.md) ➡
+⬅ [43 Java 16: Pattern Matching for instanceof](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/43_Pattern_Matching_instanceof_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [45 Java 16: Records](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/45_Records_Notes.md) ➡
 <!-- nav -->

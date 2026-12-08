@@ -1,7 +1,7 @@
 # Java Collections Framework – Part 1, 2 and 3 (Java #22, #23, #24)
 
 <!-- nav -->
-⬅ [21 Control Flow Statements in Java](21_Control_Flow_Statements_Notes.md) · [Index](00_Java_Index.md) · [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](25_26_27_HashMap_LinkedHashMap_Set_Notes.md) ➡
+⬅ [21 Control Flow Statements in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/21_Control_Flow_Statements_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/25_26_27_HashMap_LinkedHashMap_Set_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1gMXDCjmbNrPC_igkTFBoOSfZzUOvCuXy/view?usp=drive_link
@@ -825,5 +825,5 @@ public class StackExample {
 ---
 
 <!-- nav -->
-⬅ [21 Control Flow Statements in Java](21_Control_Flow_Statements_Notes.md) · [Index](00_Java_Index.md) · [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](25_26_27_HashMap_LinkedHashMap_Set_Notes.md) ➡
+⬅ [21 Control Flow Statements in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/21_Control_Flow_Statements_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/25_26_27_HashMap_LinkedHashMap_Set_Notes.md) ➡
 <!-- nav -->

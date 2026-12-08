@@ -1,12 +1,12 @@
 # Java 16: Pattern Matching for instanceof (Java #43)
 
 <!-- nav -->
-⬅ [42 Java 14: Switch Expression and Enhancements](42_Switch_Expression_Notes.md) · [Index](00_Java_Index.md) · [44 Java 21: Pattern Matching for Switch](44_Pattern_Matching_Switch_Notes.md) ➡
+⬅ [42 Java 14: Switch Expression and Enhancements](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/42_Switch_Expression_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [44 Java 21: Pattern Matching for Switch](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/44_Pattern_Matching_Switch_Notes.md) ➡
 <!-- nav -->
 
 Source: https://1drv.ms/o/c/6b364628c29feb52/IgBJQS9wVkkaRI78ISwP-lLlAfGEeBDYaF6j_APJuTQmUmQ
 
-We have already covered the `instanceof` operator in [20 Operators](20_Operators_Notes.md).
+We have already covered the `instanceof` operator in [20 Operators](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/20_Operators_Notes.md).
 
 ## 1. The old way
 
@@ -187,5 +187,5 @@ Two wheeler drive implementation
 ---
 
 <!-- nav -->
-⬅ [42 Java 14: Switch Expression and Enhancements](42_Switch_Expression_Notes.md) · [Index](00_Java_Index.md) · [44 Java 21: Pattern Matching for Switch](44_Pattern_Matching_Switch_Notes.md) ➡
+⬅ [42 Java 14: Switch Expression and Enhancements](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/42_Switch_Expression_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [44 Java 21: Pattern Matching for Switch](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/44_Pattern_Matching_Switch_Notes.md) ➡
 <!-- nav -->

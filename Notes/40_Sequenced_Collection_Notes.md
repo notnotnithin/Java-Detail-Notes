@@ -1,14 +1,14 @@
 # Java 21: SequencedCollection, SequencedSet and SequencedMap (Java #40)
 
 <!-- nav -->
-⬅ [39 Project Lombok](39_Project_Lombok_Notes.md) · [Index](00_Java_Index.md) · [41 Java 17: Sealed Classes and Interfaces](41_Sealed_Classes_Notes.md) ➡
+⬅ [39 Project Lombok](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/39_Project_Lombok_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [41 Java 17: Sealed Classes and Interfaces](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/41_Sealed_Classes_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1SpDB_VClW_XGCIDH_BfZmKwYkXUDL7yI/view?usp=drive_link
 
 These are **new interfaces added in the existing Java Collection hierarchy** (Java 21).
 
-Before understanding them, let us first see the existing Collection hierarchy and where these new interfaces fit into it. Each type of collection is covered in depth in [22–24 Collections Framework](22_23_24_Collections_Framework_Notes.md) and [25–27 HashMap, LinkedHashMap, Set](25_26_27_HashMap_LinkedHashMap_Set_Notes.md).
+Before understanding them, let us first see the existing Collection hierarchy and where these new interfaces fit into it. Each type of collection is covered in depth in [22–24 Collections Framework](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/22_23_24_Collections_Framework_Notes.md) and [25–27 HashMap, LinkedHashMap, Set](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/25_26_27_HashMap_LinkedHashMap_Set_Notes.md).
 
 ## 1. New hierarchy (Java 21+)
 
@@ -177,5 +177,5 @@ UnsupportedOperationException
 ---
 
 <!-- nav -->
-⬅ [39 Project Lombok](39_Project_Lombok_Notes.md) · [Index](00_Java_Index.md) · [41 Java 17: Sealed Classes and Interfaces](41_Sealed_Classes_Notes.md) ➡
+⬅ [39 Project Lombok](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/39_Project_Lombok_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [41 Java 17: Sealed Classes and Interfaces](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/41_Sealed_Classes_Notes.md) ➡
 <!-- nav -->

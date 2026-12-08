@@ -1,7 +1,7 @@
 # Java 15: Text Blocks (Java #46)
 
 <!-- nav -->
-⬅ [45 Java 16: Records](45_Records_Notes.md) · [Index](00_Java_Index.md) · [47 Optionals (Java 8–11)](47_Optionals_Notes.md) ➡
+⬅ [45 Java 16: Records](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/45_Records_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [47 Optionals (Java 8–11)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/47_Optionals_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1DkRnpbBtgQQiFCuhWtjteWFWcEBGYS-9/view?usp=drive_link
@@ -319,5 +319,5 @@ public class TextBlockDemo {
 ---
 
 <!-- nav -->
-⬅ [45 Java 16: Records](45_Records_Notes.md) · [Index](00_Java_Index.md) · [47 Optionals (Java 8–11)](47_Optionals_Notes.md) ➡
+⬅ [45 Java 16: Records](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/45_Records_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [47 Optionals (Java 8–11)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/47_Optionals_Notes.md) ➡
 <!-- nav -->

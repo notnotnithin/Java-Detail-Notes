@@ -1,7 +1,7 @@
 # Traditional File Handling via Streams (Java #48)
 
 <!-- nav -->
-⬅ [47 Optionals (Java 8–11)](47_Optionals_Notes.md) · [Index](00_Java_Index.md) · [49 Java NIO (File IO) – Part 1](49_NIO_Part1_Notes.md) ➡
+⬅ [47 Optionals (Java 8–11)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/47_Optionals_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [49 Java NIO (File IO) – Part 1](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/49_NIO_Part1_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1wJ38eciZvOcftxCabNVBA-DefsaZbd8h/view?usp=drive_link
@@ -613,5 +613,5 @@ this is Shrayansh
 ---
 
 <!-- nav -->
-⬅ [47 Optionals (Java 8–11)](47_Optionals_Notes.md) · [Index](00_Java_Index.md) · [49 Java NIO (File IO) – Part 1](49_NIO_Part1_Notes.md) ➡
+⬅ [47 Optionals (Java 8–11)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/47_Optionals_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [49 Java NIO (File IO) – Part 1](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/49_NIO_Part1_Notes.md) ➡
 <!-- nav -->

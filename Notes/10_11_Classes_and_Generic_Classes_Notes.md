@@ -1,7 +1,7 @@
 # Classes and Generic Classes in Java (Java #10, #11)
 
 <!-- nav -->
-⬅ [09 Java Memory Management and Garbage Collector](09_Memory_Management_and_Garbage_Collector_Notes.md) · [Index](00_Java_Index.md) · [12–13 Enum, POJO, Singleton and Immutable Classes](12_13_Enum_POJO_Singleton_Immutable_Notes.md) ➡
+⬅ [09 Java Memory Management and Garbage Collector](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/09_Memory_Management_and_Garbage_Collector_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [12–13 Enum, POJO, Singleton and Immutable Classes](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/12_13_Enum_POJO_Singleton_Immutable_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1eE5Pculcp0qem6tMPHDz9h-jhMclzGIt/view?usp=drive_link
@@ -30,7 +30,7 @@ Source: https://drive.google.com/file/d/1eE5Pculcp0qem6tMPHDz9h-jhMclzGIt/view?u
 - Immutable class
 - Wrapper class
 
-(Enum, POJO, Singleton and Immutable are covered in [12–13 Enum, POJO, Singleton and Immutable](12_13_Enum_POJO_Singleton_Immutable_Notes.md), wrapper classes in [06 Reference Data Types](06_Reference_Data_Types_Notes.md).)
+(Enum, POJO, Singleton and Immutable are covered in [12–13 Enum, POJO, Singleton and Immutable](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/12_13_Enum_POJO_Singleton_Immutable_Notes.md), wrapper classes in [06 Reference Data Types](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/06_Reference_Data_Types_Notes.md).)
 
 ## 2. Concrete class
 
@@ -893,5 +893,5 @@ public class Print {
 ---
 
 <!-- nav -->
-⬅ [09 Java Memory Management and Garbage Collector](09_Memory_Management_and_Garbage_Collector_Notes.md) · [Index](00_Java_Index.md) · [12–13 Enum, POJO, Singleton and Immutable Classes](12_13_Enum_POJO_Singleton_Immutable_Notes.md) ➡
+⬅ [09 Java Memory Management and Garbage Collector](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/09_Memory_Management_and_Garbage_Collector_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [12–13 Enum, POJO, Singleton and Immutable Classes](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/12_13_Enum_POJO_Singleton_Immutable_Notes.md) ➡
 <!-- nav -->

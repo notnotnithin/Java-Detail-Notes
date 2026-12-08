@@ -1,7 +1,7 @@
 # Optionals (Java 8–11) (Java #47)
 
 <!-- nav -->
-⬅ [46 Java 15: Text Blocks](46_Text_Blocks_Notes.md) · [Index](00_Java_Index.md) · [48 Traditional File Handling via Streams](48_Traditional_File_Handling_Notes.md) ➡
+⬅ [46 Java 15: Text Blocks](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/46_Text_Blocks_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [48 Traditional File Handling via Streams](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/48_Traditional_File_Handling_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/14g1osv4HfhVIZ2rSlHeOW6F3tVkjqGZq/view?usp=drive_link
@@ -353,7 +353,7 @@ String output = userNameOptional.orElseThrow(() -> new IllegalArgumentException(
 
 ## 7. Transforming values
 
-Optional `map(Function)`, `flatMap(Function)` and `filter(Predicate)` are conceptually similar to Stream `map`, `flatMap` and `filter`, so check Stream first ([28 Streams](28_Streams_Notes.md)).
+Optional `map(Function)`, `flatMap(Function)` and `filter(Predicate)` are conceptually similar to Stream `map`, `flatMap` and `filter`, so check Stream first ([28 Streams](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/28_Streams_Notes.md)).
 
 **Difference:**
 
@@ -814,5 +814,5 @@ public class OptDemo {
 ---
 
 <!-- nav -->
-⬅ [46 Java 15: Text Blocks](46_Text_Blocks_Notes.md) · [Index](00_Java_Index.md) · [48 Traditional File Handling via Streams](48_Traditional_File_Handling_Notes.md) ➡
+⬅ [46 Java 15: Text Blocks](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/46_Text_Blocks_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [48 Traditional File Handling via Streams](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/48_Traditional_File_Handling_Notes.md) ➡
 <!-- nav -->

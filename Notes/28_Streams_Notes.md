@@ -1,7 +1,7 @@
 # Streams in Java 8 (Java #28)
 
 <!-- nav -->
-⬅ [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](25_26_27_HashMap_LinkedHashMap_Set_Notes.md) · [Index](00_Java_Index.md) · [29 Multithreading – Part 1: Process vs Threads](29_Multithreading_Part1_Process_vs_Threads_Notes.md) ➡
+⬅ [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/25_26_27_HashMap_LinkedHashMap_Set_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [29 Multithreading – Part 1: Process vs Threads](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/29_Multithreading_Part1_Process_vs_Threads_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1A2BAJ2o8sMQlizTOgIBe-kLRmgNPI614/view?usp=drive_link
@@ -415,5 +415,5 @@ Sample output: the sequential run prints `121, 484, 1089, ... 12100` in order an
 ---
 
 <!-- nav -->
-⬅ [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](25_26_27_HashMap_LinkedHashMap_Set_Notes.md) · [Index](00_Java_Index.md) · [29 Multithreading – Part 1: Process vs Threads](29_Multithreading_Part1_Process_vs_Threads_Notes.md) ➡
+⬅ [25–26–27 HashMap, LinkedHashMap, TreeMap and Set](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/25_26_27_HashMap_LinkedHashMap_Set_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [29 Multithreading – Part 1: Process vs Threads](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/29_Multithreading_Part1_Process_vs_Threads_Notes.md) ➡
 <!-- nav -->

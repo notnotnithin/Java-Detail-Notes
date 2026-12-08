@@ -1,12 +1,12 @@
 # Multithreading – Part 3: Thread Joining (Java #31)
 
 <!-- nav -->
-⬅ [30 Multithreading – Part 2: Thread Creation](30_Multithreading_Part2_Thread_Creation_Notes.md) · [Index](00_Java_Index.md) · [32 Multithreading – Part 4: Locks and Condition](32_Multithreading_Part4_Locks_and_Condition_Notes.md) ➡
+⬅ [30 Multithreading – Part 2: Thread Creation](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/30_Multithreading_Part2_Thread_Creation_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [32 Multithreading – Part 4: Locks and Condition](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/32_Multithreading_Part4_Locks_and_Condition_Notes.md) ➡
 <!-- nav -->
 
 Source: https://notebook.zohopublic.in/public/notes/74tdob1b1f9bf584f44228974656f4d93519d
 
-(Part 2, [30 Thread Creation](30_Multithreading_Part2_Thread_Creation_Notes.md), ends with the producer–consumer assignment. The solution is below, first the other topics of this part.)
+(Part 2, [30 Thread Creation](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/30_Multithreading_Part2_Thread_Creation_Notes.md), ends with the producer–consumer assignment. The solution is below, first the other topics of this part.)
 
 ## 1. Why are `stop()`, `suspend()` and `resume()` deprecated?
 
@@ -178,7 +178,7 @@ Consumed: 5
 Consumed: 6
 ```
 
-The exact interleaving can differ between runs. `while` (not `if`) around `wait()` protects against spurious wake-ups, as seen in [30 Thread Creation](30_Multithreading_Part2_Thread_Creation_Notes.md).
+The exact interleaving can differ between runs. `while` (not `if`) around `wait()` protects against spurious wake-ups, as seen in [30 Thread Creation](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/30_Multithreading_Part2_Thread_Creation_Notes.md).
 
 ## 6. Runnable demo of join, priority and daemon
 
@@ -211,5 +211,5 @@ public class Thr {
 ---
 
 <!-- nav -->
-⬅ [30 Multithreading – Part 2: Thread Creation](30_Multithreading_Part2_Thread_Creation_Notes.md) · [Index](00_Java_Index.md) · [32 Multithreading – Part 4: Locks and Condition](32_Multithreading_Part4_Locks_and_Condition_Notes.md) ➡
+⬅ [30 Multithreading – Part 2: Thread Creation](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/30_Multithreading_Part2_Thread_Creation_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [32 Multithreading – Part 4: Locks and Condition](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/32_Multithreading_Part4_Locks_and_Condition_Notes.md) ➡
 <!-- nav -->

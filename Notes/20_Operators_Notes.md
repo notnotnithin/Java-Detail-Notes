@@ -1,7 +1,7 @@
 # Operators in Java (Java #20)
 
 <!-- nav -->
-⬅ [19 Exception Handling in Java](19_Exception_Handling_Notes.md) · [Index](00_Java_Index.md) · [21 Control Flow Statements in Java](21_Control_Flow_Statements_Notes.md) ➡
+⬅ [19 Exception Handling in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/19_Exception_Handling_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [21 Control Flow Statements in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/21_Control_Flow_Statements_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1lAMOdu4_4R4uiwE_h0dTaxMmrHwvLfhl/view?usp=drive_link
@@ -390,5 +390,5 @@ public class PrecedenceDemo {
 ---
 
 <!-- nav -->
-⬅ [19 Exception Handling in Java](19_Exception_Handling_Notes.md) · [Index](00_Java_Index.md) · [21 Control Flow Statements in Java](21_Control_Flow_Statements_Notes.md) ➡
+⬅ [19 Exception Handling in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/19_Exception_Handling_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [21 Control Flow Statements in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/21_Control_Flow_Statements_Notes.md) ➡
 <!-- nav -->

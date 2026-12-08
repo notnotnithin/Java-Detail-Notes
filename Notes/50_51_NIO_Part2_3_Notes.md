@@ -1,12 +1,12 @@
 # Java NIO (File IO) – Part 2 and 3: Buffer and FileChannel (Java #50–51)
 
 <!-- nav -->
-⬅ [49 Java NIO (File IO) – Part 1](49_NIO_Part1_Notes.md) · [Index](00_Java_Index.md)
+⬅ [49 Java NIO (File IO) – Part 1](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/49_NIO_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md)
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/14Yf5NS5tR7dkBGwPOc3rPAAzURWV4i7k/view?usp=drive_link
 
-In [49 NIO Part 1](49_NIO_Part1_Notes.md) we saw the enhancements NIO (File I/O) provides compared to stream based file handling. Here we cover the implementation part.
+In [49 NIO Part 1](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/49_NIO_Part1_Notes.md) we saw the enhancements NIO (File I/O) provides compared to stream based file handling. Here we cover the implementation part.
 
 ## 1. The 2 important parts of NIO (File I/O)
 
@@ -100,7 +100,7 @@ bb.put((byte) 0);
 bb.put((byte) 65);
 ```
 
-And while reading we have to read all 4 bytes and club them together to make the int back. That is an overhead (similar to the `DataInputStream` use case in streams, see [48 Traditional File Handling](48_Traditional_File_Handling_Notes.md)).
+And while reading we have to read all 4 bytes and club them together to make the int back. That is an overhead (similar to the `DataInputStream` use case in streams, see [48 Traditional File Handling](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/48_Traditional_File_Handling_Notes.md)).
 
 In NIO (File I/O) we can do this in two ways.
 
@@ -431,7 +431,7 @@ mmap.put(2, (byte) 'c');
 mmap.force();      // flush page cache to disk now
 ```
 
-This is the page fault flow from [49 NIO Part 1](49_NIO_Part1_Notes.md).
+This is the page fault flow from [49 NIO Part 1](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/49_NIO_Part1_Notes.md).
 
 **Usecase 3: character encoding and decoding**
 
@@ -639,5 +639,5 @@ Price: 100€
 ---
 
 <!-- nav -->
-⬅ [49 Java NIO (File IO) – Part 1](49_NIO_Part1_Notes.md) · [Index](00_Java_Index.md)
+⬅ [49 Java NIO (File IO) – Part 1](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/49_NIO_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md)
 <!-- nav -->

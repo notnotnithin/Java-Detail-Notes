@@ -1,7 +1,7 @@
 # Multithreading – Part 5: Lock Free Concurrency (CAS) (Java #33)
 
 <!-- nav -->
-⬅ [32 Multithreading – Part 4: Locks and Condition](32_Multithreading_Part4_Locks_and_Condition_Notes.md) · [Index](00_Java_Index.md) · [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](34_Multithreading_Part6_ThreadPools_Notes.md) ➡
+⬅ [32 Multithreading – Part 4: Locks and Condition](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/32_Multithreading_Part4_Locks_and_Condition_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/34_Multithreading_Part6_ThreadPools_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1Zx662N0AwNu2gha5QDn8Ga4D_sxPjxn0/view?usp=drive_link
@@ -10,7 +10,7 @@ Source: https://drive.google.com/file/d/1Zx662N0AwNu2gha5QDn8Ga4D_sxPjxn0/view?u
 
 ![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/33_Multithreading_Part5_Lock_Free_Concurrency_Notes-01.png)
 
-- **Lock based mechanism:** `synchronized`, `ReentrantLock`, `StampedLock`, `ReadWriteLock`, `Semaphore` (see [32 Locks and Condition](32_Multithreading_Part4_Locks_and_Condition_Notes.md)).
+- **Lock based mechanism:** `synchronized`, `ReentrantLock`, `StampedLock`, `ReadWriteLock`, `Semaphore` (see [32 Locks and Condition](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/32_Multithreading_Part4_Locks_and_Condition_Notes.md)).
 - **Lock free mechanism:** the **CAS operation (Compare-and-Swap)**, used by `AtomicInteger`, `AtomicBoolean`, `AtomicLong`, `AtomicReference`.
 
 ## 2. Lock free mechanism: CAS (Compare and Swap)
@@ -201,7 +201,7 @@ System.out.println(a.get());                  // 10
 
 ## 5. Concurrent collections
 
-Every normal collection has a thread safe counterpart. This table shows which one to use and what it uses internally (the hierarchy is in [22–24 Collections Framework](22_23_24_Collections_Framework_Notes.md)):
+Every normal collection has a thread safe counterpart. This table shows which one to use and what it uses internally (the hierarchy is in [22–24 Collections Framework](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/22_23_24_Collections_Framework_Notes.md)):
 
 | Collection | Concurrent collection | Uses (lock) |
 |---|---|---|
@@ -249,5 +249,5 @@ public class ConcurrentCollectionsDemo {
 ---
 
 <!-- nav -->
-⬅ [32 Multithreading – Part 4: Locks and Condition](32_Multithreading_Part4_Locks_and_Condition_Notes.md) · [Index](00_Java_Index.md) · [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](34_Multithreading_Part6_ThreadPools_Notes.md) ➡
+⬅ [32 Multithreading – Part 4: Locks and Condition](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/32_Multithreading_Part4_Locks_and_Condition_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/34_Multithreading_Part6_ThreadPools_Notes.md) ➡
 <!-- nav -->

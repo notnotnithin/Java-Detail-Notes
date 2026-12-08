@@ -1,7 +1,7 @@
 # Project Lombok (Java #39)
 
 <!-- nav -->
-⬅ [38 ThreadLocal and Virtual Thread vs Platform Thread](38_Virtual_Thread_vs_Normal_Thread_Notes.md) · [Index](00_Java_Index.md) · [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](40_Sequenced_Collection_Notes.md) ➡
+⬅ [38 ThreadLocal and Virtual Thread vs Platform Thread](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/38_Virtual_Thread_vs_Normal_Thread_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/40_Sequenced_Collection_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1griShscTmjIpPz1gO1fO-MmvnPPWXtCI/view?usp=drive_link
@@ -248,7 +248,7 @@ Generated:
 
 ### 6. `@EqualsAndHashCode`
 
-We have already seen the **equals and hashCode contract** in the HashMap internal working note ([25–27 HashMap, LinkedHashMap, Set](25_26_27_HashMap_LinkedHashMap_Set_Notes.md)). We can use Lombok to generate this code for us. **By default it uses all non-static and non-transient fields.**
+We have already seen the **equals and hashCode contract** in the HashMap internal working note ([25–27 HashMap, LinkedHashMap, Set](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/25_26_27_HashMap_LinkedHashMap_Set_Notes.md)). We can use Lombok to generate this code for us. **By default it uses all non-static and non-transient fields.**
 
 ```java
 @EqualsAndHashCode
@@ -410,5 +410,5 @@ public final class TestPojo {
 ---
 
 <!-- nav -->
-⬅ [38 ThreadLocal and Virtual Thread vs Platform Thread](38_Virtual_Thread_vs_Normal_Thread_Notes.md) · [Index](00_Java_Index.md) · [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](40_Sequenced_Collection_Notes.md) ➡
+⬅ [38 ThreadLocal and Virtual Thread vs Platform Thread](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/38_Virtual_Thread_vs_Normal_Thread_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/40_Sequenced_Collection_Notes.md) ➡
 <!-- nav -->

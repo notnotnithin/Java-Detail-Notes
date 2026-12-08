@@ -1,7 +1,7 @@
 # How a Java Program Works (Java #2, #3)
 
 <!-- nav -->
-⬅ [01 OOPs Concepts in Java](01_OOPs_Concepts_Notes.md) · [Index](00_Java_Index.md) · [04–05 Java Variables – Primitive Data Types in Depth](04_05_Primitive_Data_Types_Notes.md) ➡
+⬅ [01 OOPs Concepts in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/01_OOPs_Concepts_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [04–05 Java Variables – Primitive Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/04_05_Primitive_Data_Types_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1orNECv5ucicgyhcC58tsQ10lTqj0Xc0K/view?usp=drive_link
@@ -101,5 +101,5 @@ class Helper {                 // OK: non-public (package-private) classes can s
 ---
 
 <!-- nav -->
-⬅ [01 OOPs Concepts in Java](01_OOPs_Concepts_Notes.md) · [Index](00_Java_Index.md) · [04–05 Java Variables – Primitive Data Types in Depth](04_05_Primitive_Data_Types_Notes.md) ➡
+⬅ [01 OOPs Concepts in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/01_OOPs_Concepts_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [04–05 Java Variables – Primitive Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/04_05_Primitive_Data_Types_Notes.md) ➡
 <!-- nav -->

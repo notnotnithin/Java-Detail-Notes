@@ -1,7 +1,7 @@
 # Methods and Constructors in Java (Java #7, #8)
 
 <!-- nav -->
-⬅ [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](06_Reference_Data_Types_Notes.md) · [Index](00_Java_Index.md) · [09 Java Memory Management and Garbage Collector](09_Memory_Management_and_Garbage_Collector_Notes.md) ➡
+⬅ [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/06_Reference_Data_Types_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [09 Java Memory Management and Garbage Collector](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/09_Memory_Management_and_Garbage_Collector_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1KEMCFaA5phnL1qneiWPPsSeDGoRqFyWK/view?usp=drive_link
@@ -401,5 +401,5 @@ public class SuperDemo {
 ---
 
 <!-- nav -->
-⬅ [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](06_Reference_Data_Types_Notes.md) · [Index](00_Java_Index.md) · [09 Java Memory Management and Garbage Collector](09_Memory_Management_and_Garbage_Collector_Notes.md) ➡
+⬅ [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/06_Reference_Data_Types_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [09 Java Memory Management and Garbage Collector](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/09_Memory_Management_and_Garbage_Collector_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Enum, POJO, Singleton and Immutable Classes (Java #12, #13)
 
 <!-- nav -->
-⬅ [10–11 Classes and Generic Classes in Java](10_11_Classes_and_Generic_Classes_Notes.md) · [Index](00_Java_Index.md) · [14–15 Interfaces in Java – in Depth](14_15_Interfaces_Notes.md) ➡
+⬅ [10–11 Classes and Generic Classes in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/10_11_Classes_and_Generic_Classes_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [14–15 Interfaces in Java – in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/14_15_Interfaces_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1MplD0GcXSgk1qCGQ7NFx4tWh8LDP_HtK/view?usp=drive_link
@@ -585,10 +585,10 @@ Since we're passing a copy of the list, new items won't be added to it, hence ma
 
 # Part F – Wrapper class
 
-Already discussed in [06 Reference Data Types](06_Reference_Data_Types_Notes.md#5-wrapper-classes).
+Already discussed in [06 Reference Data Types](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/06_Reference_Data_Types_Notes.md#5-wrapper-classes).
 
 ---
 
 <!-- nav -->
-⬅ [10–11 Classes and Generic Classes in Java](10_11_Classes_and_Generic_Classes_Notes.md) · [Index](00_Java_Index.md) · [14–15 Interfaces in Java – in Depth](14_15_Interfaces_Notes.md) ➡
+⬅ [10–11 Classes and Generic Classes in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/10_11_Classes_and_Generic_Classes_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [14–15 Interfaces in Java – in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/14_15_Interfaces_Notes.md) ➡
 <!-- nav -->

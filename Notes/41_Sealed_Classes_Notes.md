@@ -1,7 +1,7 @@
 # Java 17: Sealed Classes and Interfaces (Java #41)
 
 <!-- nav -->
-⬅ [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](40_Sequenced_Collection_Notes.md) · [Index](00_Java_Index.md) · [42 Java 14: Switch Expression and Enhancements](42_Switch_Expression_Notes.md) ➡
+⬅ [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/40_Sequenced_Collection_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [42 Java 14: Switch Expression and Enhancements](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/42_Switch_Expression_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1Vay3BP3eOD--1uECyvE3OGKEAdEvAFQF/view
@@ -176,5 +176,5 @@ Because the compiler knows **every permitted subtype** of `Shape`, the `switch` 
 ---
 
 <!-- nav -->
-⬅ [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](40_Sequenced_Collection_Notes.md) · [Index](00_Java_Index.md) · [42 Java 14: Switch Expression and Enhancements](42_Switch_Expression_Notes.md) ➡
+⬅ [40 Java 21: SequencedCollection, SequencedSet and SequencedMap](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/40_Sequenced_Collection_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [42 Java 14: Switch Expression and Enhancements](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/42_Switch_Expression_Notes.md) ➡
 <!-- nav -->

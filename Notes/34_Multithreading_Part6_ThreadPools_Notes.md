@@ -1,7 +1,7 @@
 # Multithreading – Part 6: Thread Pools and ThreadPoolExecutor (Java #34)
 
 <!-- nav -->
-⬅ [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) · [Index](00_Java_Index.md) · [35 Multithreading – Part 7: Future, Callable and CompletableFuture](35_Multithreading_Part7_CompletableFuture_Notes.md) ➡
+⬅ [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [35 Multithreading – Part 7: Future, Callable and CompletableFuture](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/35_Multithreading_Part7_CompletableFuture_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1KYoFTnEGJl2dmkIYNdYd4YHoHolWEK-d/view?usp=drive_link
@@ -240,5 +240,5 @@ fixed.shutdown();
 ---
 
 <!-- nav -->
-⬅ [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) · [Index](00_Java_Index.md) · [35 Multithreading – Part 7: Future, Callable and CompletableFuture](35_Multithreading_Part7_CompletableFuture_Notes.md) ➡
+⬅ [33 Multithreading – Part 5: Lock Free Concurrency (CAS)](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/33_Multithreading_Part5_Lock_Free_Concurrency_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [35 Multithreading – Part 7: Future, Callable and CompletableFuture](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/35_Multithreading_Part7_CompletableFuture_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Interfaces in Java – in Depth (Java #14, #15)
 
 <!-- nav -->
-⬅ [12–13 Enum, POJO, Singleton and Immutable Classes](12_13_Enum_POJO_Singleton_Immutable_Notes.md) · [Index](00_Java_Index.md) · [16 Functional Interface and Lambda Expression](16_Functional_Interface_and_Lambda_Notes.md) ➡
+⬅ [12–13 Enum, POJO, Singleton and Immutable Classes](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/12_13_Enum_POJO_Singleton_Immutable_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [16 Functional Interface and Lambda Expression](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/16_Functional_Interface_and_Lambda_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/17tRa9KAj2RrAUbhAT_N8fBOT5BzU_PKb/view?usp=drive_link
@@ -14,7 +14,7 @@ What this note covers:
 - Interface implementation
 - Nested interface
 - Difference between interface and abstract class
-- **Java 8 interface features:** default method, static method, functional interface and lambda expression (see [16 Functional Interface and Lambda](16_Functional_Interface_and_Lambda_Notes.md))
+- **Java 8 interface features:** default method, static method, functional interface and lambda expression (see [16 Functional Interface and Lambda](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/16_Functional_Interface_and_Lambda_Notes.md))
 - **Java 9 interface features:** private method and private static method
 
 ## 1. What is an interface?
@@ -551,5 +551,5 @@ public class InterfaceFeaturesDemo {
 ---
 
 <!-- nav -->
-⬅ [12–13 Enum, POJO, Singleton and Immutable Classes](12_13_Enum_POJO_Singleton_Immutable_Notes.md) · [Index](00_Java_Index.md) · [16 Functional Interface and Lambda Expression](16_Functional_Interface_and_Lambda_Notes.md) ➡
+⬅ [12–13 Enum, POJO, Singleton and Immutable Classes](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/12_13_Enum_POJO_Singleton_Immutable_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [16 Functional Interface and Lambda Expression](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/16_Functional_Interface_and_Lambda_Notes.md) ➡
 <!-- nav -->

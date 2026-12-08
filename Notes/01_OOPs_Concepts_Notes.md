@@ -1,7 +1,7 @@
 # OOPs Concepts in Java (Java #1)
 
 <!-- nav -->
-[Index](00_Java_Index.md) · [02–03 How a Java Program Works](02_03_How_Java_Program_Works_Notes.md) ➡
+[Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [02–03 How a Java Program Works](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/02_03_How_Java_Program_Works_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1eg_I2kdII2_KPtzGifky-YEvFcgaCX4H/view?usp=drive_link
@@ -336,5 +336,5 @@ class School {
 ---
 
 <!-- nav -->
-[Index](00_Java_Index.md) · [02–03 How a Java Program Works](02_03_How_Java_Program_Works_Notes.md) ➡
+[Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [02–03 How a Java Program Works](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/02_03_How_Java_Program_Works_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Java Variables – Reference (Non-Primitive) Data Types in Depth (Java #6)
 
 <!-- nav -->
-⬅ [04–05 Java Variables – Primitive Data Types in Depth](04_05_Primitive_Data_Types_Notes.md) · [Index](00_Java_Index.md) · [07–08 Methods and Constructors in Java](07_08_Methods_and_Constructors_Notes.md) ➡
+⬅ [04–05 Java Variables – Primitive Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/04_05_Primitive_Data_Types_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [07–08 Methods and Constructors in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/07_08_Methods_and_Constructors_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1y23GVqAKPxQ72ZAP1_uOsJW2XfnBDhX5/view?usp=drive_link
@@ -270,5 +270,5 @@ public class ConstantDemo {
 ---
 
 <!-- nav -->
-⬅ [04–05 Java Variables – Primitive Data Types in Depth](04_05_Primitive_Data_Types_Notes.md) · [Index](00_Java_Index.md) · [07–08 Methods and Constructors in Java](07_08_Methods_and_Constructors_Notes.md) ➡
+⬅ [04–05 Java Variables – Primitive Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/04_05_Primitive_Data_Types_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [07–08 Methods and Constructors in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/07_08_Methods_and_Constructors_Notes.md) ➡
 <!-- nav -->

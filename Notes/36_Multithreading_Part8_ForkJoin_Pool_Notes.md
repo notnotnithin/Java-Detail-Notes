@@ -1,7 +1,7 @@
 # Multithreading – Part 8: Fork-Join Pool and the Executors Pools (Java #36)
 
 <!-- nav -->
-⬅ [35 Multithreading – Part 7: Future, Callable and CompletableFuture](35_Multithreading_Part7_CompletableFuture_Notes.md) · [Index](00_Java_Index.md) · [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) ➡
+⬅ [35 Multithreading – Part 7: Future, Callable and CompletableFuture](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/35_Multithreading_Part7_CompletableFuture_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1KKf8vPtl6sOi085sRr-QpQd-WGNnE4VI/view
@@ -129,5 +129,5 @@ public class ComputeSumTask extends RecursiveTask<Integer> {
 ---
 
 <!-- nav -->
-⬅ [35 Multithreading – Part 7: Future, Callable and CompletableFuture](35_Multithreading_Part7_CompletableFuture_Notes.md) · [Index](00_Java_Index.md) · [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) ➡
+⬅ [35 Multithreading – Part 7: Future, Callable and CompletableFuture](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/35_Multithreading_Part7_CompletableFuture_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [37 Multithreading – Part 9: Shutdown and Scheduled ThreadPool](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/37_Multithreading_Part9_Scheduled_ThreadPool_Notes.md) ➡
 <!-- nav -->

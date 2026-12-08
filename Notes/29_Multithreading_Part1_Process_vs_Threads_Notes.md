@@ -1,7 +1,7 @@
 # Multithreading – Part 1: Process vs Threads (Java #29)
 
 <!-- nav -->
-⬅ [28 Streams in Java 8](28_Streams_Notes.md) · [Index](00_Java_Index.md) · [30 Multithreading – Part 2: Thread Creation](30_Multithreading_Part2_Thread_Creation_Notes.md) ➡
+⬅ [28 Streams in Java 8](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/28_Streams_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [30 Multithreading – Part 2: Thread Creation](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/30_Multithreading_Part2_Thread_Creation_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/15GLro4BgRTIFFyMAarBuqO5K_R9C1_ie/view?usp=drive_link
@@ -140,5 +140,5 @@ public class SharedHeapDemo {
 ---
 
 <!-- nav -->
-⬅ [28 Streams in Java 8](28_Streams_Notes.md) · [Index](00_Java_Index.md) · [30 Multithreading – Part 2: Thread Creation](30_Multithreading_Part2_Thread_Creation_Notes.md) ➡
+⬅ [28 Streams in Java 8](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/28_Streams_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [30 Multithreading – Part 2: Thread Creation](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/30_Multithreading_Part2_Thread_Creation_Notes.md) ➡
 <!-- nav -->

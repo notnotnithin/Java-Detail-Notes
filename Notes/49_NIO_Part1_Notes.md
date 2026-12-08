@@ -1,7 +1,7 @@
 # Java NIO (File IO) – Part 1 (Java #49)
 
 <!-- nav -->
-⬅ [48 Traditional File Handling via Streams](48_Traditional_File_Handling_Notes.md) · [Index](00_Java_Index.md) · [50–51 Java NIO (File IO) – Part 2 and 3: Buffer and FileChannel](50_51_NIO_Part2_3_Notes.md) ➡
+⬅ [48 Traditional File Handling via Streams](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/48_Traditional_File_Handling_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [50–51 Java NIO (File IO) – Part 2 and 3: Buffer and FileChannel](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/50_51_NIO_Part2_3_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1kmCPgztBpKGmA1aw0VZXlg7T3_M_GBk7/view?usp=drive_link
@@ -15,7 +15,7 @@ NIO is divided in 2 parts:
 
 Here we focus on the **File IO** part.
 
-**Question:** when we already have file handling via streams ([48 Traditional File Handling](48_Traditional_File_Handling_Notes.md)), why do we need NIO (File IO)?
+**Question:** when we already have file handling via streams ([48 Traditional File Handling](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/48_Traditional_File_Handling_Notes.md)), why do we need NIO (File IO)?
 
 ## 2. Advantages of NIO over traditional stream file handling
 
@@ -274,5 +274,5 @@ xyzZ456789ABCDEF
 ---
 
 <!-- nav -->
-⬅ [48 Traditional File Handling via Streams](48_Traditional_File_Handling_Notes.md) · [Index](00_Java_Index.md) · [50–51 Java NIO (File IO) – Part 2 and 3: Buffer and FileChannel](50_51_NIO_Part2_3_Notes.md) ➡
+⬅ [48 Traditional File Handling via Streams](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/48_Traditional_File_Handling_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [50–51 Java NIO (File IO) – Part 2 and 3: Buffer and FileChannel](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/50_51_NIO_Part2_3_Notes.md) ➡
 <!-- nav -->

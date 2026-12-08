@@ -1,7 +1,7 @@
 # Multithreading – Part 7: Future, Callable and CompletableFuture (Java #35)
 
 <!-- nav -->
-⬅ [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](34_Multithreading_Part6_ThreadPools_Notes.md) · [Index](00_Java_Index.md) · [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](36_Multithreading_Part8_ForkJoin_Pool_Notes.md) ➡
+⬅ [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/34_Multithreading_Part6_ThreadPools_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/36_Multithreading_Part8_ForkJoin_Pool_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/16AgWyZ0WwisQUHw4eGwOsOQDOgbO2DO5/view?usp=drive_link
@@ -374,5 +374,5 @@ The `...Async` version of each method runs the step on another thread, the plain
 ---
 
 <!-- nav -->
-⬅ [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](34_Multithreading_Part6_ThreadPools_Notes.md) · [Index](00_Java_Index.md) · [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](36_Multithreading_Part8_ForkJoin_Pool_Notes.md) ➡
+⬅ [34 Multithreading – Part 6: Thread Pools and ThreadPoolExecutor](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/34_Multithreading_Part6_ThreadPools_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [36 Multithreading – Part 8: Fork-Join Pool and the Executors Pools](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/36_Multithreading_Part8_ForkJoin_Pool_Notes.md) ➡
 <!-- nav -->

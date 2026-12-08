@@ -1,7 +1,7 @@
 # Annotations in Java (Java #18)
 
 <!-- nav -->
-⬅ [17 Java Reflection](17_Java_Reflection_Notes.md) · [Index](00_Java_Index.md) · [19 Exception Handling in Java](19_Exception_Handling_Notes.md) ➡
+⬅ [17 Java Reflection](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/17_Java_Reflection_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [19 Exception Handling in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/19_Exception_Handling_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1zlZFUnNwuksAUJKwRXiIHkx2_8YrDWgb/view?usp=drive_link
@@ -11,7 +11,7 @@ Source: https://drive.google.com/file/d/1zlZFUnNwuksAUJKwRXiIHkx2_8YrDWgb/view?u
 - It is kind of adding **META DATA** to the Java code.
 - Its usage is **OPTIONAL**.
 - We can use this meta data information at **runtime** and can add certain logic in our code if wanted.
-- How to read the meta data information? Using **reflection** (see [17 Java Reflection](17_Java_Reflection_Notes.md)).
+- How to read the meta data information? Using **reflection** (see [17 Java Reflection](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/17_Java_Reflection_Notes.md)).
 - Annotations can be applied anywhere: classes, methods, interfaces, fields, parameters etc.
 
 Example: an annotation is denoted using `@`.
@@ -144,7 +144,7 @@ public interface Bird {          // compile error: multiple non-overriding abstr
 }
 ```
 
-(See [16 Functional Interface and Lambda](16_Functional_Interface_and_Lambda_Notes.md).)
+(See [16 Functional Interface and Lambda](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/16_Functional_Interface_and_Lambda_Notes.md).)
 
 ### 3.5 `@SafeVarargs`
 
@@ -435,5 +435,5 @@ public class CustomAnnotationDemo {
 ---
 
 <!-- nav -->
-⬅ [17 Java Reflection](17_Java_Reflection_Notes.md) · [Index](00_Java_Index.md) · [19 Exception Handling in Java](19_Exception_Handling_Notes.md) ➡
+⬅ [17 Java Reflection](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/17_Java_Reflection_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [19 Exception Handling in Java](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/19_Exception_Handling_Notes.md) ➡
 <!-- nav -->

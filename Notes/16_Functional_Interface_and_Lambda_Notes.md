@@ -1,7 +1,7 @@
 # Functional Interface and Lambda Expression (Java #16)
 
 <!-- nav -->
-⬅ [14–15 Interfaces in Java – in Depth](14_15_Interfaces_Notes.md) · [Index](00_Java_Index.md) · [17 Java Reflection](17_Java_Reflection_Notes.md) ➡
+⬅ [14–15 Interfaces in Java – in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/14_15_Interfaces_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [17 Java Reflection](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/17_Java_Reflection_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/10-_r4_MUxosOGzjhw7Snv4NrGhOpoy5s/view?usp=drive_link
@@ -135,7 +135,7 @@ Bird b3 = value -> System.out.println("flying " + value);            // one para
 
 - Much **less code**: no separate class file and no anonymous-class boilerplate.
 - The code that does the job sits right where it is used.
-- It is the base for the Streams API and for passing behaviour as a parameter (see [28 Streams](28_Streams_Notes.md)).
+- It is the base for the Streams API and for passing behaviour as a parameter (see [28 Streams](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/28_Streams_Notes.md)).
 
 ## 4. Types of functional interface
 
@@ -364,5 +364,5 @@ public class LambdaDemo {
 ---
 
 <!-- nav -->
-⬅ [14–15 Interfaces in Java – in Depth](14_15_Interfaces_Notes.md) · [Index](00_Java_Index.md) · [17 Java Reflection](17_Java_Reflection_Notes.md) ➡
+⬅ [14–15 Interfaces in Java – in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/14_15_Interfaces_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [17 Java Reflection](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/17_Java_Reflection_Notes.md) ➡
 <!-- nav -->

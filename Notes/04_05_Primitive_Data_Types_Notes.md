@@ -1,7 +1,7 @@
 # Java Variables – Primitive Data Types in Depth (Java #4, #5)
 
 <!-- nav -->
-⬅ [02–03 How a Java Program Works](02_03_How_Java_Program_Works_Notes.md) · [Index](00_Java_Index.md) · [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](06_Reference_Data_Types_Notes.md) ➡
+⬅ [02–03 How a Java Program Works](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/02_03_How_Java_Program_Works_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/06_Reference_Data_Types_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1vWVJ9nAIbih0vier0XD-jFaUCujWuYnU/view?usp=drive_link
@@ -323,5 +323,5 @@ public class FloatDemo {
 ---
 
 <!-- nav -->
-⬅ [02–03 How a Java Program Works](02_03_How_Java_Program_Works_Notes.md) · [Index](00_Java_Index.md) · [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](06_Reference_Data_Types_Notes.md) ➡
+⬅ [02–03 How a Java Program Works](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/02_03_How_Java_Program_Works_Notes.md) · [Index](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/00_Java_Index.md) · [06 Java Variables – Reference (Non-Primitive) Data Types in Depth](https://github.com/notnotnithin/Java-Detail-Notes/blob/main/Notes/06_Reference_Data_Types_Notes.md) ➡
 <!-- nav -->
