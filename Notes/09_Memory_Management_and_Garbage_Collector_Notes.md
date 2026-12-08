@@ -76,7 +76,7 @@ class Person { }
 
 Memory for this code:
 
-![Diagram](diagrams/09_Memory_Management_and_Garbage_Collector_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/09_Memory_Management_and_Garbage_Collector_Notes-01.png)
 
 - The scope for `main()` holds `primitiveVariable1 = 10`, `personObj`, `stringLiteral` and `memObj`.
 - The scope for `memoryManagementTest()` (a separate block on top) holds `personObj2`, `stringLiteral2` and `stringLiteral3`.
@@ -85,7 +85,7 @@ Memory for this code:
 
 **What happens as the code finishes**
 
-![Diagram](diagrams/09_Memory_Management_and_Garbage_Collector_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/09_Memory_Management_and_Garbage_Collector_Notes-02.png)
 
 1. As soon as we encounter the closing bracket of `memoryManagementTest`, its scope ends and it deletes its scope, so all of that block of the stack gets deleted (in LIFO order).
 2. Control comes back to `main()`. Since nothing is there after calling `memoryManagementTest`, we encounter the closing bracket, which means the scope of `main` ends and its portion in the stack begins to be deleted in LIFO order.
@@ -125,7 +125,7 @@ Here `pobj` has a strong reference to a `Person` object in the heap memory, and 
 WeakReference<Person> weakPobj = new WeakReference<Person>(new Person());
 ```
 
-![Diagram](diagrams/09_Memory_Management_and_Garbage_Collector_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/09_Memory_Management_and_Garbage_Collector_Notes-03.png)
 
 ### Soft reference
 - It is a type of weak reference, but the difference is that in this case the object will be deleted **only when there is a shortage of space in the heap**. So GC is allowed to delete a soft reference, but it will keep the object if sufficient space is there in the heap.
@@ -169,7 +169,7 @@ Heap memory is divided into two parts: **Young generation** and **Old generation
 
 The young generation is further divided into 3 parts named **Eden**, **S0 (S zero)** and **S1**. S0 and S1 are known as **survivor spaces**.
 
-![Diagram](diagrams/09_Memory_Management_and_Garbage_Collector_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/09_Memory_Management_and_Garbage_Collector_Notes-04.png)
 
 ### How an object moves through the heap
 
@@ -180,7 +180,7 @@ The young generation is further divided into 3 parts named **Eden**, **S0 (S zer
   - Moves the rest of the survivor objects into one of the survivor spaces, i.e. S0 or S1, and adds an **age** to the objects.
 - Now GC has run once. This whole process is called **minor GC**, as it happens very periodically and very fast.
 
-![Diagram](diagrams/09_Memory_Management_and_Garbage_Collector_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/09_Memory_Management_and_Garbage_Collector_Notes-05.png)
 
 Step by step, following the same example:
 
@@ -226,7 +226,7 @@ Already discussed above.
 ### Mark and Sweep with compact memory
 Once the GC runs, the remaining objects are put in a **sequential memory block**, leaving another sequential block free to put objects.
 
-![Diagram](diagrams/09_Memory_Management_and_Garbage_Collector_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/09_Memory_Management_and_Garbage_Collector_Notes-06.png)
 
 So this is known as **mark and sweep with compaction**.
 

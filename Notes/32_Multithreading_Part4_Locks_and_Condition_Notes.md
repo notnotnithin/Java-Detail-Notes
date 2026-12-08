@@ -10,7 +10,7 @@ Source: https://drive.google.com/file/d/1LOjJ_lMzOhF2ebY6aiXf2i5voqSM_0sv/view?u
 
 Locks in `java.util.concurrent`: `ReentrantLock`, `ReadWriteLock`, `StampedLock`, `Semaphore`, and `Condition`.
 
-![Diagram](diagrams/32_Multithreading_Part4_Locks_and_Condition_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/32_Multithreading_Part4_Locks_and_Condition_Notes-01.png)
 
 **In simple words:** `synchronized` is the automatic, built-in lock. These classes are the manual version: you call `lock()` yourself and you **must** call `unlock()` in a `finally` block, but in return you get extra features (read/write locks, optimistic reads, limited permits, several wait queues).
 

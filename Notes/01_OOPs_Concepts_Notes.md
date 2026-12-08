@@ -38,7 +38,7 @@ A **class** is a blueprint (skeleton) of an object.
 - From one class we can create **multiple objects**.
 - To create a class, use the keyword `class`.
 
-![Diagram](diagrams/01_OOPs_Concepts_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/01_OOPs_Concepts_Notes-01.png)
 
 ```java
 class Student {
@@ -81,7 +81,7 @@ Examples:
 
 Advantage of abstraction: it **increases security and confidentiality**.
 
-![Diagram](diagrams/01_OOPs_Concepts_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/01_OOPs_Concepts_Notes-02.png)
 
 ```java
 interface Car {
@@ -124,7 +124,7 @@ When the user calls `applyBrake()`, internally it invokes step-1, step-2 and so 
   - Loosely coupled code
   - Better access control and security
 
-![Diagram](diagrams/01_OOPs_Concepts_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/01_OOPs_Concepts_Notes-03.png)
 
 ```java
 class Dog {
@@ -200,9 +200,9 @@ public class InheritanceDemo {
 - **Hierarchical inheritance:** Class A → Class B and Class A → Class C
 - **Multiple inheritance:** Class C extends both A and B. This is **not supported in Java** because of the **diamond problem**, but there is a workaround using interfaces.
 
-![Diagram](diagrams/01_OOPs_Concepts_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/01_OOPs_Concepts_Notes-04.png)
 
-![Diagram](diagrams/01_OOPs_Concepts_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/01_OOPs_Concepts_Notes-05.png)
 
 ```java
 class A { }
@@ -236,7 +236,7 @@ class Duck implements Flyer, Swimmer {
   - **Compile-time / static polymorphism / method overloading**
   - **Run-time / dynamic polymorphism / method overriding**
 
-![Diagram](diagrams/01_OOPs_Concepts_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/01_OOPs_Concepts_Notes-06.png)
 
 **Method overloading** – same name, different parameters. The method to call is picked based on the parameters.
 
@@ -309,7 +309,7 @@ Which method to call is decided at **runtime**, and this is known as method over
   - **Aggregation** – both objects can survive individually, which means the ending of one object will not end the other object.
   - **Composition** – the ending of one object will end the other object.
 
-![Diagram](diagrams/01_OOPs_Concepts_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/01_OOPs_Concepts_Notes-07.png)
 
 ```java
 class Engine {

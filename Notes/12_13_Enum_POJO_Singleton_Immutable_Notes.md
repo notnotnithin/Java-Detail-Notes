@@ -17,7 +17,7 @@ Source: https://drive.google.com/file/d/1MplD0GcXSgk1qCGQ7NFx4tWh8LDP_HtK/view?u
 - No annotations should be used like `@Table`, `@Entity`, `@Id` etc.
 - It should not extend any class or implement any interface.
 
-![Diagram](diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-01.png)
 
 ```java
 public class Student {                 // public class with default public constructor
@@ -98,7 +98,7 @@ public class Main {
 
 ### 2.2 Enum with custom values
 
-![Diagram](diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-02.png)
 
 ```java
 public enum EnumWithCustomValues {
@@ -345,7 +345,7 @@ public class MyOtherClass extends TestClass {   // compile error: Cannot inherit
 
 The objective of this class is to **create only a single object**. For example, if we want to create a DB connection, we want it to be singleton.
 
-![Diagram](diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-04.png)
 
 Different ways of creating a singleton class:
 - Eager initialization
@@ -469,7 +469,7 @@ Here the `synchronized` is not on the method, but on the block. Because of `sync
 
 **Its disadvantage is that there is a memory issue in this.**
 
-![Diagram](diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-03.png)
 
 Each core has its dedicated L1 cache which is used to cache the objects, and from time to time it syncs with memory.
 
@@ -537,7 +537,7 @@ public class SingletonDemo {
 - Just getter methods, which **return a copy** of the member variable.
 - Examples: `String`, wrapper classes etc.
 
-![Diagram](diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/12_13_Enum_POJO_Singleton_Immutable_Notes-05.png)
 
 ```java
 final class MyImmutableClass {

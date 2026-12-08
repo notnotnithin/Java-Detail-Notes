@@ -70,7 +70,7 @@ poolObj.submit(() -> {
 
 **Motto of virtual threads: get higher throughput, not lower latency.**
 
-![Diagram](diagrams/38_Virtual_Thread_vs_Normal_Thread_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/38_Virtual_Thread_vs_Normal_Thread_Notes-01.png)
 
 ### Normal thread (platform thread)
 

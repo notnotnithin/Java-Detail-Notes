@@ -70,7 +70,7 @@ A lambda expression is **a way to implement the functional interface.**
 
 ### Different ways to implement a functional interface
 
-![Diagram](diagrams/16_Functional_Interface_and_Lambda_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/16_Functional_Interface_and_Lambda_Notes-01.png)
 
 **1) Using `implements`**
 
@@ -120,7 +120,7 @@ public class Main {
 }
 ```
 
-![Diagram](diagrams/16_Functional_Interface_and_Lambda_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/16_Functional_Interface_and_Lambda_Notes-03.png)
 
 - `()` holds the parameters, the **arrow operator `->`** separates them from the body, `{}` is the body.
 - Shorter forms of the same lambda:
@@ -141,7 +141,7 @@ Bird b3 = value -> System.out.println("flying " + value);            // one para
 
 All of these are present in the package `java.util.function`.
 
-![Diagram](diagrams/16_Functional_Interface_and_Lambda_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/16_Functional_Interface_and_Lambda_Notes-02.png)
 
 ### 4.1 Consumer
 Represents an operation that **accepts a single input parameter and returns no result**.
@@ -250,7 +250,7 @@ public class Main {
 
 ## 5. When a functional interface extends from another interface
 
-![Diagram](diagrams/16_Functional_Interface_and_Lambda_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/16_Functional_Interface_and_Lambda_Notes-04.png)
 
 ### Use case 1: functional interface extending a non-functional interface
 

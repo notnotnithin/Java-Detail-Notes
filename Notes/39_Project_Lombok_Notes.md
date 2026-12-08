@@ -12,7 +12,7 @@ Source: https://drive.google.com/file/d/1griShscTmjIpPz1gO1fO-MmvnPPWXtCI/view?u
 - During compilation, it **processes the annotations and injects code** into our Java classes.
 - Compatible with Java 6 and all later versions.
 
-![Diagram](diagrams/39_Project_Lombok_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/39_Project_Lombok_Notes-01.png)
 
 **In simple words:** you write `@Getter` and Lombok writes `getName()` for you while compiling. The `.java` file stays short, the `.class` file contains the full code.
 
@@ -274,7 +274,7 @@ A shortcut for:
 - `@Setter` on all non-final fields
 - `@RequiredArgsConstructor`
 
-![Diagram](diagrams/39_Project_Lombok_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/39_Project_Lombok_Notes-02.png)
 
 ```java
 @Data

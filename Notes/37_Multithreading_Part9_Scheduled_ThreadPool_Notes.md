@@ -61,7 +61,7 @@ List<Runnable> waiting = pool.shutdownNow();   // interrupts running tasks, retu
 
 Runs tasks **after a delay** or **repeatedly**.
 
-![Diagram](diagrams/37_Multithreading_Part9_Scheduled_ThreadPool_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/37_Multithreading_Part9_Scheduled_ThreadPool_Notes-01.png)
 
 | Method | Meaning |
 |---|---|

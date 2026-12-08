@@ -82,7 +82,7 @@ System.out.println(u.getName());        // this does not compile
 
 ## 3. Major Optional methods
 
-![Diagram](diagrams/47_Optionals_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/47_Optionals_Notes-01.png)
 
 | Group | Methods |
 |---|---|
@@ -576,7 +576,7 @@ Optional<String> output = userNameOptional.or(() -> Optional.of("default value")
 
 ### Realistic use case of `or`
 
-![Diagram](diagrams/47_Optionals_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/47_Optionals_Notes-02.png)
 
 ```java
 Optional<User> user =

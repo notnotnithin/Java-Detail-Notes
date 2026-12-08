@@ -14,9 +14,9 @@ Before understanding them, let us first see the existing Collection hierarchy an
 
 The highlighted boxes are the **new interfaces**, all the others already existed.
 
-![Diagram](diagrams/40_Sequenced_Collection_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/40_Sequenced_Collection_Notes-01.png)
 
-![Diagram](diagrams/40_Sequenced_Collection_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/40_Sequenced_Collection_Notes-02.png)
 
 - `SequencedCollection` extends `Collection`. `List` and `Deque` now extend it.
 - `SequencedSet` extends both `SequencedCollection` and `Set`. `SortedSet` (so `NavigableSet` and `TreeSet`) and `LinkedHashSet` are sequenced sets.
@@ -70,7 +70,7 @@ If we observe the collections which are sequenced, we find the same 7 needs:
 
 There was **no common interface**, each collection had its own method names, which is difficult to remember and maintain (`list.get(0)`, `deque.getFirst()`, `sortedSet.first()`, `linkedHashSet.iterator().next()` all mean "the first element"). That is one of the gaps which `SequencedCollection`, `SequencedSet` and `SequencedMap` are trying to fill.
 
-![Diagram](diagrams/40_Sequenced_Collection_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/40_Sequenced_Collection_Notes-03.png)
 
 ```java
 public interface SequencedCollection<E> extends Collection<E> {

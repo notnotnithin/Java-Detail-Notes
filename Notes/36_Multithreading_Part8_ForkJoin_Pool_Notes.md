@@ -58,7 +58,7 @@ public class ExecutorsDemo {
 
 ## 2. Work stealing: the Fork-Join pool
 
-![Diagram](diagrams/36_Multithreading_Part8_ForkJoin_Pool_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/36_Multithreading_Part8_ForkJoin_Pool_Notes-01.png)
 
 - The number of threads is decided from the **available processors**.
 - There is one **submission queue**, and **every thread has its own work-stealing deque**.
@@ -70,7 +70,7 @@ public class ExecutorsDemo {
 
 ## 3. Example: sum of 0 to 100 by divide and conquer
 
-![Diagram](diagrams/36_Multithreading_Part8_ForkJoin_Pool_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/36_Multithreading_Part8_ForkJoin_Pool_Notes-02.png)
 
 ```java
 import java.util.concurrent.ForkJoinPool;

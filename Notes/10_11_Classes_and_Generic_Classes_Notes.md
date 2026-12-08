@@ -10,7 +10,7 @@ Source: https://drive.google.com/file/d/1eE5Pculcp0qem6tMPHDz9h-jhMclzGIt/view?u
 
 ## 1. Types of classes
 
-![Diagram](diagrams/10_11_Classes_and_Generic_Classes_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-01.png)
 
 - Concrete class
 - Abstract class
@@ -73,7 +73,7 @@ public class Rectangle implements Shape {
 - If a parent has some features which all child classes have in common, then this can be used.
 - **Constructors can be created inside them**, and with the `super` keyword from child classes we can access them.
 
-![Diagram](diagrams/10_11_Classes_and_Generic_Classes_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-02.png)
 
 ```java
 public abstract class Car {
@@ -134,7 +134,7 @@ Both remaining abstract methods (`pressClutch` and `pressDualBreakSystem`) are i
 - In Java, in the absence of any explicit superclass, **every class is implicitly a subclass of the `Object` class**.
 - `Object` is the topmost class in Java. It has some common methods like `clone()`, `toString()`, `equals()`, `notify()`, `wait()` etc.
 
-![Diagram](diagrams/10_11_Classes_and_Generic_Classes_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-03.png)
 
 ```java
 public class Person {
@@ -183,7 +183,7 @@ It is of 2 types:
   - Local inner class
   - Anonymous inner class
 
-![Diagram](diagrams/10_11_Classes_and_Generic_Classes_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-04.png)
 
 ### 5.1 Static nested class
 
@@ -397,7 +397,7 @@ An inner class **without a name** is called an anonymous class.
 
 **Why is it used?** When we want to **override the behaviour of a method without even creating any subclass**.
 
-![Diagram](diagrams/10_11_Classes_and_Generic_Classes_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-05.png)
 
 ```java
 public abstract class Car {
@@ -720,7 +720,7 @@ public class Main {
 - **Lower bounded wildcard:** `<? super LowerBoundClassName>`, i.e. the class name and above.
 - **Unbounded wildcard:** `<?>`, only you can read.
 
-![Diagram](diagrams/10_11_Classes_and_Generic_Classes_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-06.png)
 
 **Why do we need them?** Say I have a `Vehicle` class and `Bus`, `Car` are extending it:
 
@@ -858,7 +858,7 @@ public class Print {
 }
 ```
 
-![Diagram](diagrams/10_11_Classes_and_Generic_Classes_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-07.png)
 
 **Generic method erasure**
 

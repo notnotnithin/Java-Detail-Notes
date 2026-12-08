@@ -23,7 +23,7 @@ With the old way there is an **extra overhead of doing this type casting**, whic
 
 ## 2. With pattern matching
 
-![Diagram](diagrams/43_Pattern_Matching_instanceof_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/43_Pattern_Matching_instanceof_Notes-01.png)
 
 ```java
 Object obj = "hello world";

@@ -40,7 +40,7 @@ System.out.println(
     });
 ```
 
-![Diagram](diagrams/44_Pattern_Matching_Switch_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/44_Pattern_Matching_Switch_Notes-01.png)
 
 Java 21 pattern matching for switch has two sides:
 

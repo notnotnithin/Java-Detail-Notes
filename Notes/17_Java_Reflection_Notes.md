@@ -30,7 +30,7 @@ To reflect a class, we first need to get an object of `Class`.
 - The JVM creates **one `Class` object for each and every class which is loaded during runtime**.
 - This `Class` object has **metadata information** about the particular class, like its methods, fields, constructors etc.
 
-![Diagram](diagrams/17_Java_Reflection_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/17_Java_Reflection_Notes-01.png)
 
 ### How to get the `Class` object of a particular class? There are 3 ways
 
@@ -130,7 +130,7 @@ All of them are **`get` methods, not `set` methods**. The important ones:
 
 The package **`java.lang.reflect`** provides classes (`Method`, `Field`, `Constructor`, `Modifier` ...) that can be used to access and manipulate the value of fields, methods, constructors etc. These classes are generally returned by the above-listed `get` methods only.
 
-![Diagram](diagrams/17_Java_Reflection_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/17_Java_Reflection_Notes-02.png)
 
 ## 4. Reflection of methods
 

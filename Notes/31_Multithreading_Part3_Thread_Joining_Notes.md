@@ -16,7 +16,7 @@ Source: https://notebook.zohopublic.in/public/notes/74tdob1b1f9bf584f44228974656
 
 Both `suspend` and `resume` could lead to issues like **deadlock**. Let us see an example.
 
-![Diagram](diagrams/31_Multithreading_Part3_Thread_Joining_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/31_Multithreading_Part3_Thread_Joining_Notes-01.png)
 
 | Time | Main | Thread T1 | Thread T2 |
 |---|---|---|---|
@@ -34,7 +34,7 @@ The safe way is cooperative: use `wait()` (which **releases the lock**) with `no
 - When `join()` is invoked on a thread object, the **current thread is blocked and waits for that specific thread to finish.**
 - It is helpful when we want to **coordinate between threads**, or to ensure we **complete a certain task before moving ahead.**
 
-![Diagram](diagrams/31_Multithreading_Part3_Thread_Joining_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/31_Multithreading_Part3_Thread_Joining_Notes-02.png)
 
 ```java
 Thread t1 = new Thread(() -> { /* task 1 */ });

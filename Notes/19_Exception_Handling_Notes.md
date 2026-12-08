@@ -15,7 +15,7 @@ Source: https://drive.google.com/file/d/1-J8ppiadzHsgBEJuFOCEVFsOFA5GbeGL/view?u
   - Stack trace etc.
 - The runtime system uses this Exception object and finds the class (method) which can handle it.
 
-![Diagram](diagrams/19_Exception_Handling_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/19_Exception_Handling_Notes-01.png)
 
 ```java
 public class Main {
@@ -55,7 +55,7 @@ None of the methods handled it, so the runtime system terminated the program abr
 
 ## 2. Exception hierarchy
 
-![Diagram](diagrams/19_Exception_Handling_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/19_Exception_Handling_Notes-02.png)
 
 - `Object` → `Throwable` → `Error` and `Exception`.
 - **Error:** serious problems you normally do not handle, e.g. `OutOfMemoryError`, `StackOverflowError`.
@@ -289,7 +289,7 @@ try {
 - Mostly used for **closing the object, adding logs** etc.
 - If JVM related issues like out of memory, system shut down, or our process is forcefully killed, then the finally block does not get executed.
 
-![Diagram](diagrams/19_Exception_Handling_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/19_Exception_Handling_Notes-03.png)
 
 ```java
 public class Main {

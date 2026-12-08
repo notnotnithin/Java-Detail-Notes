@@ -8,7 +8,7 @@ Source: https://drive.google.com/file/d/1Zx662N0AwNu2gha5QDn8Ga4D_sxPjxn0/view?u
 
 ## 1. Two ways to achieve concurrency
 
-![Diagram](diagrams/33_Multithreading_Part5_Lock_Free_Concurrency_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/33_Multithreading_Part5_Lock_Free_Concurrency_Notes-01.png)
 
 - **Lock based mechanism:** `synchronized`, `ReentrantLock`, `StampedLock`, `ReadWriteLock`, `Semaphore` (see [32 Locks and Condition](32_Multithreading_Part4_Locks_and_Condition_Notes.md)).
 - **Lock free mechanism:** the **CAS operation (Compare-and-Swap)**, used by `AtomicInteger`, `AtomicBoolean`, `AtomicLong`, `AtomicReference`.
@@ -26,7 +26,7 @@ It uses the CAS technique:
   - The **ABA problem** is solved using a version or timestamp.
 - **New value:** the value to be written to the memory, if the current value matches the expected value.
 
-![Diagram](diagrams/33_Multithreading_Part5_Lock_Free_Concurrency_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/33_Multithreading_Part5_Lock_Free_Concurrency_Notes-02.png)
 
 In pseudo code, in one indivisible step:
 

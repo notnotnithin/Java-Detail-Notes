@@ -44,7 +44,7 @@ public class Student {
 
 The `new` keyword allocates a memory block (the object) and the variable's name holds a **reference** to the actual memory.
 
-![Diagram](diagrams/06_Reference_Data_Types_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/06_Reference_Data_Types_Notes-01.png)
 
 In Java, **everything is pass by value**. With the help of reference variables we achieve the functionality of pointers in C++ (what is copied is the reference value).
 
@@ -88,7 +88,7 @@ This applies to normal strings. If we create one using the `new` keyword, it is 
 String s3 = new String("hello");
 ```
 
-![Diagram](diagrams/06_Reference_Data_Types_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/06_Reference_Data_Types_Notes-02.png)
 
 ```java
 public class StringPoolDemo {
@@ -144,7 +144,7 @@ public class Student {
 }
 ```
 
-![Diagram](diagrams/06_Reference_Data_Types_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/06_Reference_Data_Types_Notes-03.png)
 
 The variables `softwareEngineer` and `teacher` hold a reference to `Engineer` and `Teacher` type objects in the heap memory. So we can store the objects of a child in a parent-type variable, or store the objects in the same class itself, but **we cannot create an object of an interface**:
 
@@ -175,7 +175,7 @@ public class InterfaceRefDemo {
 - A sequence of memory storing the **same datatype**.
 - `int[] arr = new int[5];` or `int arr[] = new int[5];` (5 is the capacity of the array).
 
-![Diagram](diagrams/06_Reference_Data_Types_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/06_Reference_Data_Types_Notes-04.png)
 
 `arr[0] = 10, arr[1] = 6, arr[2] = 10, arr[3] = 40, arr[4] = 20`
 
@@ -241,7 +241,7 @@ Integer x = 20;
 int x1 = x;         // wrapper to primitive
 ```
 
-![Diagram](diagrams/06_Reference_Data_Types_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/06_Reference_Data_Types_Notes-05.png)
 
 **In simple words:** wrapper classes are the object versions of primitives. Java converts between the two automatically (boxing and unboxing), so you can put numbers in lists and maps.
 

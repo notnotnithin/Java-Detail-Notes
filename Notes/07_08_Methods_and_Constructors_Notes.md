@@ -39,7 +39,7 @@ Here `sum` is a method which takes 2 arguments and returns the addition of both 
 
 ## 2. How to declare a method
 
-![Diagram](diagrams/07_08_Methods_and_Constructors_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/07_08_Methods_and_Constructors_Notes-01.png)
 
 ```java
 public int sum(int a, int b) throws Exception {
@@ -88,7 +88,7 @@ class Greeter {
 
 ## 3. Types of methods
 
-![Diagram](diagrams/07_08_Methods_and_Constructors_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/07_08_Methods_and_Constructors_Notes-02.png)
 
 ### System defined methods
 Methods which are already defined and ready to use in Java, like `Math.sqrt()`.
@@ -322,7 +322,7 @@ public class ConstructorDemo {
 
 It means that we can **call one constructor in another constructor**. This is done using `this()` and `super()`. To chain a constructor within the **same class**, `this()` is used.
 
-![Diagram](diagrams/07_08_Methods_and_Constructors_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/07_08_Methods_and_Constructors_Notes-03.png)
 
 ```java
 public class Calculation {
@@ -357,7 +357,7 @@ Here we called another constructor within a constructor using `this()`.
 
 So `this()` and `super()` are used for constructor chaining.
 
-![Diagram](diagrams/07_08_Methods_and_Constructors_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/07_08_Methods_and_Constructors_Notes-04.png)
 
 - If the parent class has a **parameterised constructor** (and no no-argument one), then we have to mandatorily pass an argument to `super()` to call the parent class's parameterised constructor.
 

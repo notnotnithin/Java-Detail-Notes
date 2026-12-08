@@ -46,11 +46,11 @@ public class MultithreadingLearning {
 
 ## 2. What is inside a process? (memory layout)
 
-![Diagram](diagrams/29_Multithreading_Part1_Process_vs_Threads_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/29_Multithreading_Part1_Process_vs_Threads_Notes-01.png)
 
 Each process (JVM instance) has its own **code segment, data segment and heap**, and each thread inside it has its own **register, stack and counter**.
 
-![Diagram](diagrams/29_Multithreading_Part1_Process_vs_Threads_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/29_Multithreading_Part1_Process_vs_Threads_Notes-02.png)
 
 (On the hardware side each CPU has registers and a cache, and all of them talk to the main memory, RAM.)
 

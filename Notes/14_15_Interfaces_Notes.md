@@ -72,7 +72,7 @@ public class Eagle implements Bird {
 - An interface can be used as a **data type**.
 - We cannot create the object of an interface, but it can hold the reference of all the classes which implement it. And at runtime, it decides which method needs to be invoked.
 
-![Diagram](diagrams/14_15_Interfaces_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/14_15_Interfaces_Notes-01.png)
 
 ```java
 public interface Bird {
@@ -155,7 +155,7 @@ public class Main {
 }
 ```
 
-![Diagram](diagrams/14_15_Interfaces_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/14_15_Interfaces_Notes-02.png)
 
 **In simple words:** an interface is a contract. It says what a class must be able to do, not how. One interface type can point to many different implementations (polymorphism), and one class can sign many contracts (multiple inheritance), because a contract has no code that could clash.
 
@@ -326,13 +326,13 @@ public class Eagle implements Bird.NonFlyingBird {
 
 ## 8. Java 8 and Java 9 features
 
-![Diagram](diagrams/14_15_Interfaces_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/14_15_Interfaces_Notes-05.png)
 
 ### 8.1 Default method (Java 8)
 
 **The problem.** Before Java 8, an interface could have only abstract methods, and all child classes had to provide the implementation. Any new method added to an interface means a change in all its implementations.
 
-![Diagram](diagrams/14_15_Interfaces_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/14_15_Interfaces_Notes-03.png)
 
 ```java
 // Before: Bird has canFly(). Eagle and Sparrow implement it.
@@ -404,7 +404,7 @@ So `Eagle obj = new Eagle(); obj.canBreathe();` works only with the overriding v
 
 **How to extend an interface that contains a default method** (LivingThing is the parent interface with `default boolean canBreathe()`, Bird is the child interface):
 
-![Diagram](diagrams/14_15_Interfaces_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/14_15_Interfaces_Notes-04.png)
 
 ```java
 public interface LivingThing {

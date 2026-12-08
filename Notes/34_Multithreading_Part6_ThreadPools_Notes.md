@@ -12,7 +12,7 @@ Source: https://drive.google.com/file/d/1KYoFTnEGJl2dmkIYNdYd4YHoHolWEK-d/view?u
 - Once a task is completed, the worker thread **goes back to the thread pool and waits for a new task** to be assigned.
 - That means **threads can be reused**.
 
-![Diagram](diagrams/34_Multithreading_Part6_ThreadPools_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/34_Multithreading_Part6_ThreadPools_Notes-01.png)
 
 **In simple words:** instead of hiring a new worker for every job and sending them away afterwards, you keep a fixed team. Jobs wait in a queue, any free worker takes the next one.
 
@@ -29,7 +29,7 @@ Source: https://drive.google.com/file/d/1KYoFTnEGJl2dmkIYNdYd4YHoHolWEK-d/view?u
 
 ## 3. Executor framework (`java.util.concurrent`)
 
-![Diagram](diagrams/34_Multithreading_Part6_ThreadPools_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/34_Multithreading_Part6_ThreadPools_Notes-02.png)
 
 - `Executor` (interface) → `ExecutorService` (interface).
 - `ExecutorService` is implemented by **`ThreadPoolExecutor`** and **`ForkJoinPool`**.
@@ -92,7 +92,7 @@ The handler for tasks that **cannot be accepted** by the thread pool. Generally 
 
 ### How a new task is handled
 
-![Diagram](diagrams/34_Multithreading_Part6_ThreadPools_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/34_Multithreading_Part6_ThreadPools_Notes-03.png)
 
 1. If fewer than `corePoolSize` threads are running, a **new thread** is started for the task.
 2. Otherwise the task goes into the **queue**.

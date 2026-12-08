@@ -51,7 +51,7 @@ One thing we can easily notice is: **lots of boilerplate code (just for a basic 
 
 **Syntax:** `record YourRecordName(Type field1, Type field2, ...) { }`
 
-![Diagram](diagrams/45_Records_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/45_Records_Notes-01.png)
 
 ```java
 // User.java

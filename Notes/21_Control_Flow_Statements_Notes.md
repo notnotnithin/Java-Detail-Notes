@@ -6,7 +6,7 @@
 
 Source: https://drive.google.com/file/d/1C8YexhwkW_Z11g4mqbqhNoQROFvK3pqm/view?usp=drive_link
 
-![Diagram](diagrams/21_Control_Flow_Statements_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/21_Control_Flow_Statements_Notes-01.png)
 
 Control flow statements are of 3 kinds:
 - **Decision making statements:** if then, if-else, if-else-if ladder, nested-if, switch statement, switch expression
@@ -146,7 +146,7 @@ switch (expression) {
 }
 ```
 
-![Diagram](diagrams/21_Control_Flow_Statements_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/21_Control_Flow_Statements_Notes-02.png)
 
 ```java
 public class Main {
@@ -514,7 +514,7 @@ public class Main {
 // Output: 1 2 3 4 5
 ```
 
-![Diagram](diagrams/21_Control_Flow_Statements_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/21_Control_Flow_Statements_Notes-03.png)
 
 # Part C – Branching statements
 

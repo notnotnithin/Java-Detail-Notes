@@ -49,7 +49,7 @@ int $price = 100;                    // can start with $
 
 ## 2. Types of variables
 
-![Diagram](diagrams/04_05_Primitive_Data_Types_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/04_05_Primitive_Data_Types_Notes-01.png)
 
 There are **8 types of primitive variables**.
 
@@ -128,7 +128,7 @@ System.out.println(3 + (-3));                              // 0
 ### 3.1 Widening / automatic conversion
 Automatic conversion when we go from a **lower datatype to a higher datatype**.
 
-![Diagram](diagrams/04_05_Primitive_Data_Types_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/04_05_Primitive_Data_Types_Notes-02.png)
 
 ```java
 int var = 10;
@@ -222,7 +222,7 @@ public class VariableKinds {
 
 ### 5.1 Layout of a float (32 bits)
 
-![Diagram](diagrams/04_05_Primitive_Data_Types_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/04_05_Primitive_Data_Types_Notes-03.png)
 
 - **1 bit** stores the sign: 0 → positive, 1 → negative.
 - **8 bits** store the exponent.
@@ -252,7 +252,7 @@ public class VariableKinds {
 sign  binary of 129 (exponent)   mantissa 00001, rest of the bits are empty (0)
 ```
 
-![Diagram](diagrams/04_05_Primitive_Data_Types_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/04_05_Primitive_Data_Types_Notes-04.png)
 
 **Converting back to float:** this is the reverse of the above process.
 

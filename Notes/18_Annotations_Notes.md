@@ -34,7 +34,7 @@ public class Eagle implements Bird {
 
 ## 2. Types of annotations
 
-![Diagram](diagrams/18_Annotations_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/18_Annotations_Notes-01.png)
 
 - **Pre-defined annotations**
   - Used on Java code (like classes, methods etc.): `@Deprecated`, `@Override`, `@SuppressWarnings`, `@FunctionalInterface`, `@SafeVarargs`
@@ -220,7 +220,7 @@ public @interface SafeVarargs {
 
 This meta-annotation tells **how the annotation will be stored in Java**.
 
-![Diagram](diagrams/18_Annotations_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/18_Annotations_Notes-02.png)
 
 - **`RetentionPolicy.SOURCE`:** annotations will be discarded by the compiler itself and will not be recorded in the `.class` file.
 - **`RetentionPolicy.CLASS`:** annotations will be recorded in the `.class` file but will be ignored by the JVM at runtime.
@@ -263,7 +263,7 @@ public @interface SafeVarargs {
 - But it is after this meta-annotation.
 - This meta-annotation has no effect if the annotation is used on something other than a class.
 
-![Diagram](diagrams/18_Annotations_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/18_Annotations_Notes-03.png)
 
 ```java
 @Inherited

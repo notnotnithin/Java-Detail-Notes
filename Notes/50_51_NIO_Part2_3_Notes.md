@@ -31,7 +31,7 @@ In [49 NIO Part 1](49_NIO_Part1_Notes.md) we saw the enhancements NIO (File I/O)
 
 ## 2. Understand Buffer in NIO (File I/O)
 
-![Diagram](diagrams/50_51_NIO_Part2_3_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/50_51_NIO_Part2_3_Notes-01.png)
 
 `Buffer` (abstract) holds `int position; int limit; int capacity;`. `ByteBuffer` (abstract) extends it, and has three kinds:
 
@@ -79,7 +79,7 @@ buff.get();     // returns 30   (position = 3)
 buff.get();     // position == limit, so no further READ is allowed
 ```
 
-![Diagram](diagrams/50_51_NIO_Part2_3_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/50_51_NIO_Part2_3_Notes-02.png)
 
 - To read the data again from the start (second time) we can call `flip()` again or call **`rewind()`**. They reset pointers: `flip()` changes both (`limit = position`, `position = 0`), whereas `rewind()` touches only one, i.e. `position = 0`.
 - After reading, to reuse the buffer again for writing we call **`buff.clear()`**: this switches the buffer back from READ to WRITE mode and resets all pointers: `position = 0`, `limit = 6`, `capacity = 6`.
@@ -141,7 +141,7 @@ IntBuffer ib = bb.asIntBuffer();
 
 `ByteBuffer` and `IntBuffer` both point to the **same memory of bytes**, but they **maintain their own position, limit and capacity** fields. An int writes and reads bytes in groups of 4, so the capacity of `ib` is 100 / 4 = 25.
 
-![Diagram](diagrams/50_51_NIO_Part2_3_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/50_51_NIO_Part2_3_Notes-03.png)
 
 **Channel:**
 

@@ -12,7 +12,7 @@ There are 2 ways to create a thread:
 1. **Implementing the `Runnable` interface**
 2. **Extending the `Thread` class**
 
-![Diagram](diagrams/30_Multithreading_Part2_Thread_Creation_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/30_Multithreading_Part2_Thread_Creation_Notes-01.png)
 
 `Runnable` is an interface with one method `run()`. The `Thread` class itself implements `Runnable` and adds methods like `init()`, `run()`, `sleep()`, `start()`, `stop()`, `interrupt()` etc.
 
@@ -118,7 +118,7 @@ So if your class already extends something else, you cannot also extend `Thread`
 
 ## 4. Thread lifecycle
 
-![Diagram](diagrams/30_Multithreading_Part2_Thread_Creation_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/30_Multithreading_Part2_Thread_Creation_Notes-02.png)
 
 (`stop()` is deprecated, but it is the call that can force a thread from any state straight to Terminated.)
 

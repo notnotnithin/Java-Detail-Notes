@@ -102,7 +102,7 @@ public String learnTextBlock() {
 
 ## 3. Rules the compiler follows
 
-![Diagram](diagrams/46_Text_Blocks_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/46_Text_Blocks_Notes-01.png)
 
 ### 1. Opening delimiter
 

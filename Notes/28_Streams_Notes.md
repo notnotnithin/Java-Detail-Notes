@@ -12,7 +12,7 @@ Source: https://drive.google.com/file/d/1A2BAJ2o8sMQlizTOgIBe-kLRmgNPI614/view?u
 - While the elements pass through the pipeline, various operations are performed on them, like sorting, filtering etc.
 - Useful when dealing with **bulk processing** (it can do parallel processing).
 
-![Diagram](diagrams/28_Streams_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/28_Streams_Notes-01.png)
 
 - **Step 1:** the Stream is created from the data source, like a collection or an array.
 - **Step 2: Intermediate operations** like `filter()`, `sorted()`, `map()`, `distinct()` etc. are used.
@@ -256,7 +256,7 @@ after Sorted:-7
 after Sorted:-4
 ```
 
-![Diagram](diagrams/28_Streams_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/28_Streams_Notes-02.png)
 
 Each element is **processed sequentially through the pipeline** (element 4 goes through filter, peek, map, peek before 7 starts), and it can perform multiple operations on it. This feature helps the stream to process the task fast. For example, if you need to return the first number which is greater than 3, the processing will stop at 4 itself.
 
@@ -381,7 +381,7 @@ Exception in thread "main" java.lang.IllegalStateException: stream has already b
   - **Task splitting:** it uses the **spliterator** function to split the data into multiple chunks.
   - **Task submission and parallel processing:** uses the **Fork-Join pool** technique (covered in the multithreading notes).
 
-![Diagram](diagrams/28_Streams_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/28_Streams_Notes-03.png)
 
 ```java
 public class StreamExample {

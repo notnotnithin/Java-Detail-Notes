@@ -10,7 +10,7 @@ Source: https://drive.google.com/file/d/1Vay3BP3eOD--1uECyvE3OGKEAdEvAFQF/view
 
 The biggest problem is the **lack of control in inheritance**.
 
-![Diagram](diagrams/41_Sealed_Classes_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/41_Sealed_Classes_Notes-01.png)
 
 It is not possible to control the hierarchy. **Any class can join it by implementing the interface or extending the class, even if we did not plan for it.**
 
@@ -81,7 +81,7 @@ public non-sealed class Rectangle implements Shape {
 
 ## 3. Let us implement this hierarchy
 
-![Diagram](diagrams/41_Sealed_Classes_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/41_Sealed_Classes_Notes-02.png)
 
 ```java
 public sealed interface Shape permits Circle, Polygon, AbstractShape {

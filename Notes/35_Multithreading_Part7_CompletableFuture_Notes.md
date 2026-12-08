@@ -26,7 +26,7 @@ public static void main(String args[]) {
 
 A new thread (say thread1) is created here. Now, **what if the caller wants to know the status of thread1**, whether it is completed or failed etc.? That is what `Future` is for.
 
-![Diagram](diagrams/35_Multithreading_Part7_CompletableFuture_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/35_Multithreading_Part7_CompletableFuture_Notes-01.png)
 
 ## 2. Future
 
@@ -215,7 +215,7 @@ public class CompletableFutureExample {
 }
 ```
 
-![Diagram](diagrams/35_Multithreading_Part7_CompletableFuture_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/35_Multithreading_Part7_CompletableFuture_Notes-02.png)
 
 ### 4.2 `thenApply` and `thenApplyAsync`
 

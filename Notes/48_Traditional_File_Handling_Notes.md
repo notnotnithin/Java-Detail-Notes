@@ -8,7 +8,7 @@ Source: https://drive.google.com/file/d/1wJ38eciZvOcftxCabNVBA-DefsaZbd8h/view?u
 
 ## 1. The big picture
 
-![Diagram](diagrams/48_Traditional_File_Handling_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/48_Traditional_File_Handling_Notes-01.png)
 
 ### `File` (java.io)
 
@@ -152,7 +152,7 @@ read() -> buffer hit   -> 1 byte
 
 `BufferedInputStream` / `BufferedOutputStream` are good examples of the **Decorator design pattern**: they **wrap** `FileInputStream` / `FileOutputStream` and add buffering capability.
 
-![Diagram](diagrams/48_Traditional_File_Handling_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/48_Traditional_File_Handling_Notes-02.png)
 
 - `FileOutputStream` **is-a** `OutputStream` (writes bytes to a file).
 - `FilterOutputStream` is the **decorator base class**: it **is-a** `OutputStream` and also **has-a** `OutputStream` inside.
@@ -454,7 +454,7 @@ public class CharacterStreams {
 
 This is very similar to `BufferedOutputStream` and `BufferedInputStream`. We can have the layers:
 
-![Diagram](diagrams/48_Traditional_File_Handling_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/48_Traditional_File_Handling_Notes-03.png)
 
 With `BufferedInputStream` underneath, 8192 bytes in 1 syscall are fetched and buffered. Now an `InputStreamReader.read()` call fetches multiple bytes, does the decoding and returns the character.
 

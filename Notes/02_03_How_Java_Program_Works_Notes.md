@@ -14,7 +14,7 @@ Source: https://drive.google.com/file/d/1orNECv5ucicgyhcC58tsQ10lTqj0Xc0K/view?u
 
 ## 2. The 3 main components: JVM, JRE and JDK
 
-![Diagram](diagrams/02_03_How_Java_Program_Works_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/02_03_How_Java_Program_Works_Notes-01.png)
 
 **In simple words:** the three are nested like Russian dolls. JVM is the innermost, JRE wraps the JVM, and JDK wraps the JRE.
 
@@ -23,14 +23,14 @@ Source: https://drive.google.com/file/d/1orNECv5ucicgyhcC58tsQ10lTqj0Xc0K/view?u
 - It is just an **abstract machine that doesn't exist physically**.
 - Flow: Java program → (compiler) → **bytecode** → (JVM) → **machine code** → (CPU) → output.
 
-![Diagram](diagrams/02_03_How_Java_Program_Works_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/02_03_How_Java_Program_Works_Notes-02.png)
 
 - The JVM is **platform dependent**. We need to install a JVM based on the platform, i.e. macOS, Linux or Windows.
 - **Input for the JVM is bytecode and output is machine code.**
 - Since bytecode can be run by **any** JVM, it makes a Java program **platform independent**.
 - The JVM has a **JIT (Just In Time) compiler** which takes bytecode and converts it into machine code.
 
-![Diagram](diagrams/02_03_How_Java_Program_Works_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/02_03_How_Java_Program_Works_Notes-03.png)
 
 ```java
 // Hello.java
@@ -71,7 +71,7 @@ javap -c Hello        # optional: shows the bytecode instructions
 - **JEE** – Java Enterprise Edition (Jakarta EE)
 - **JME** – Java Micro / Mobile Edition
 
-![Diagram](diagrams/02_03_How_Java_Program_Works_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/02_03_How_Java_Program_Works_Notes-04.png)
 
 - **JSE is the core Java.**
 - **JEE = JSE + Servlets + JSP + Transaction API + Persistence API**

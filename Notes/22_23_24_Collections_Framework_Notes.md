@@ -38,11 +38,11 @@ Different class, different method names for the same job. With JCF every collect
 
 Blue boxes are interfaces, purple boxes are concrete classes.
 
-![Diagram](diagrams/22_23_24_Collections_Framework_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/22_23_24_Collections_Framework_Notes-01.png)
 
 The Map family:
 
-![Diagram](diagrams/22_23_24_Collections_Framework_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/22_23_24_Collections_Framework_Notes-02.png)
 
 - `Iterable` → `Collection` → `Queue`, `List`, `Set`.
 - `Queue` → `Deque`. `PriorityQueue` implements `Queue`. `ArrayDeque` and `LinkedList` implement `Deque`.
@@ -197,7 +197,7 @@ public class Main {
 
 ## 7. Queue
 
-![Diagram](diagrams/22_23_24_Collections_Framework_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/22_23_24_Collections_Framework_Notes-03.png)
 
 - `Queue` is an **interface**, a child of the `Collection` interface.
 - Generally a queue follows the **FIFO** (First In First Out) approach, but there are exceptions like `PriorityQueue`.
@@ -311,7 +311,7 @@ Note: iterating a `PriorityQueue` with `forEach` shows the internal heap order, 
 
 # Part 2 – Comparator vs Comparable
 
-![Diagram](diagrams/22_23_24_Collections_Framework_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/22_23_24_Collections_Framework_Notes-05.png)
 
 Comparator and Comparable **both provide a way to sort a collection of objects.**
 
@@ -500,7 +500,7 @@ Hierarchy: `Iterable` → `Collection` → `Queue` → `Deque` → `ArrayDeque` 
 
 Methods of `Collection` + `Queue` (add, offer, poll, remove, peek, element) + the Deque methods below.
 
-![Diagram](diagrams/22_23_24_Collections_Framework_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/22_23_24_Collections_Framework_Notes-04.png)
 
 | | Throws exception (first end) | Does not throw (first end) | Throws exception (last end) | Does not throw (last end) |
 |---|---|---|---|---|

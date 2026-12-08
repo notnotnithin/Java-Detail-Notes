@@ -19,7 +19,7 @@ Example: `5 + 3`
 
 ## 2. Categories of operators
 
-![Diagram](diagrams/20_Operators_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/20_Operators_Notes-01.png)
 
 There are 7 categories of operators.
 
@@ -229,7 +229,7 @@ It basically **reverses the bits**: 0 → 1 and 1 → 0.
 
 Let's compute `~4` (NOT of 4). In Java numbers are signed, i.e. the Most Significant Bit (MSB) tells the sign of the number.
 
-![Diagram](diagrams/20_Operators_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/20_Operators_Notes-02.png)
 
 - Binary of 4 (using 4 bits, MSB first, weights 2^3 2^2 2^1 2^0): `0 1 0 0`. MSB is 0, so it is positive.
 - NOT reverses all the bits, so `~4` is `1 0 1 1`.
@@ -252,7 +252,7 @@ These are used to **shift the bits of a number left or right**.
 - `>>>` (unsigned right shift)
 - There is no unsigned left shift, as `<<` and `<<<` would be equal.
 
-![Diagram](diagrams/20_Operators_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/20_Operators_Notes-03.png)
 
 **`>>` signed right shift** fills the most significant bit with the **sign of the number**.
 - `11000110 >> 1` = `11100011` (the bits shift right, and the MSB is added as the same sign as the original number, 1)

@@ -12,7 +12,7 @@ Continues from [22–24 Collections Framework](22_23_24_Collections_Framework_No
 
 ## 1. Map hierarchy and properties
 
-![Diagram](diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-01.png)
 
 `Map` is an interface and its implementations are:
 - **HashMap:** does not maintain the order.
@@ -138,7 +138,7 @@ Take `map.put(1,"A"); map.put(21,"B"); map.put(23,"C"); map.put(141,"D"); map.pu
 
 In a plain HashMap the entries sit in `Entry<K,V>[]` buckets and entries that land in the same bucket are chained with `next` (key 1 and 21 share a bucket, 23 and 25 share a bucket). A `LinkedHashMap` entry additionally carries **`before`** and **`after`** pointers which link all the entries in the order they were inserted.
 
-![Diagram](diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-02.png)
 
 ```java
 import java.util.*;
@@ -232,7 +232,7 @@ public class TreeMapExample {
 
 **How the tree is stored.** Each node holds `Left | Parent | Key | Value | Right`. Put `4/"SJ"`, then `1/"PJ"`, then `5/"KJ"`: 4 becomes the root (parent = null), 1 goes to its left (smaller), 5 goes to its right (bigger).
 
-![Diagram](diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-03.png)
 
 ### Methods available in the `SortedMap` interface
 
@@ -307,7 +307,7 @@ System.out.println(map.pollFirstEntry());     // 1=A  (removed)
 
 ## 7. Set
 
-![Diagram](diagrams/22_23_24_Collections_Framework_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/22_23_24_Collections_Framework_Notes-01.png)
 
 **Few properties of Set:**
 1. A collection of objects, but it **does not contain duplicate values** (and only **one `null`** value can be inserted).
@@ -327,7 +327,7 @@ Behaviours worth noting on the `Collection` methods:
 
 The other methods (`size`, `isEmpty`, `contains`, `toArray`, `remove`, `clear`, `equals`, `stream`, `parallelStream`, `iterator`) work as in the Collection table.
 
-![Diagram](diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/25_26_27_HashMap_LinkedHashMap_Set_Notes-04.png)
 
 ## 8. HashSet
 

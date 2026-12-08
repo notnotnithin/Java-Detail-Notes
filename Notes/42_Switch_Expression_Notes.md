@@ -67,7 +67,7 @@ switch (day) {
 
 There are many problems with the old switch statement. Let us see them one by one and how the Java 14 switch features resolved them.
 
-![Diagram](diagrams/42_Switch_Expression_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/42_Switch_Expression_Notes-01.png)
 
 ## 2. 1st problem: multiple lines of case stacking
 

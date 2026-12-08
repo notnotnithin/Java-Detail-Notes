@@ -63,7 +63,7 @@ while ((byteValue = bis.read()) != -1) {
 
 But internally this happens:
 
-![Diagram](diagrams/49_NIO_Part1_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/49_NIO_Part1_Notes-01.png)
 
 1. JVM allocates a temporary space in native memory (say at address `0xC0001000`).
 2. JVM asks the OS to write the file data at address `0xC0001000`. The OS writes it there.
@@ -124,7 +124,7 @@ So the recommendation: when we create objects in native memory, we should **expl
 
 Use case: we have to read the file data from disk and send it to a destination.
 
-![Diagram](diagrams/49_NIO_Part1_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/49_NIO_Part1_Notes-02.png)
 
 **Traditional file handling (stream):**
 
@@ -189,7 +189,7 @@ At this point the page table is **empty**, no memory is reserved in RAM. Only th
 
 ### Now the process reads file data
 
-![Diagram](diagrams/49_NIO_Part1_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/49_NIO_Part1_Notes-03.png)
 
 Say the JVM wants to **read byte 256** of the file. It simply does: base virtual address + 256 = `0x7000` (28672 in decimal) + 256 = 28928 decimal = `0x7100`. So: read the byte at address `0x7100`.
 
