@@ -1,0 +1,8 @@
+flowchart TD
+  S["source: 2, 1, 4, 7, 10"] --> F["filter (val #gt;= 3)"]
+  F -->|"element 4"| P1["peek: after filter"]
+  P1 --> M["map (val * -1)"]
+  M --> P2["peek: after negating"]
+  P2 --> So["sorted()<br/>needs ALL elements before it starts"]
+  So --> P3["peek: after sorted"]
+  N["each element travels through the pipeline one by one,<br/>so the printed order is: after filter 4, after negating -4, after filter 7, ...<br/>then, once all are in, sorted prints -10, -7, -4"]

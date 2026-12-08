@@ -1,0 +1,6 @@
+flowchart TD
+  U["Bird b1 = new Eagle()<br/>Bird b2 = new Hen()<br/>b1.fly() and b2.fly()"] -->|"interface used as a data type;<br/>the object decides which fly() runs at runtime"| B["interface Bird<br/>void fly()"]
+  B --> E["class Eagle implements Bird"]
+  B --> H["class Hen implements Bird"]
+  N["new Bird() is not allowed"]:::bad
+  classDef bad fill:#ffdede,stroke:#cc0000,color:#333

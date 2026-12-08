@@ -1,0 +1,8 @@
+flowchart TD
+  D["Deque: both ends"]
+  D --> I["Insert<br/>addFirst(e) / offerFirst(e)<br/>addLast(e) / offerLast(e)"]
+  D --> R["Remove<br/>removeFirst() / pollFirst()<br/>removeLast() / pollLast()"]
+  D --> X["Examine<br/>getFirst() / peekFirst()<br/>getLast() / peekLast()"]
+  X --> N["Methods without a 'poll/offer/peek' name throw an exception when they fail,<br/>poll / offer / peek return null or false instead"]
+  S["As a STACK (LIFO): push() calls addFirst(), pop() calls removeFirst()"]
+  Q["As a QUEUE (FIFO): add() calls addLast(), poll() calls pollFirst()"]

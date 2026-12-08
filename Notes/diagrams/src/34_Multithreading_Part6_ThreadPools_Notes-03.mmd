@@ -1,0 +1,8 @@
+flowchart TD
+  N["new task submitted"] --> C{"threads running #lt; corePoolSize?"}
+  C -->|"yes"| T1["start a new thread for it"]
+  C -->|"no"| Q{"work queue full?"}
+  Q -->|"no"| P["put the task in the queue"]
+  Q -->|"yes"| M{"threads #lt; maximumPoolSize?"}
+  M -->|"yes"| T2["start an extra thread"]
+  M -->|"no"| R["RejectedExecutionHandler"]

@@ -1,0 +1,6 @@
+flowchart TD
+  B["interface Bird"]
+  B --> D["default method (Java 8)<br/>body, inherited, can be overridden"]
+  B --> S["static method (Java 8)<br/>body, called as Bird.canBreathe(), cannot be overridden"]
+  B --> P["private method (Java 9)<br/>helper for default methods, only inside the interface"]
+  B --> PS["private static method (Java 9)<br/>helper callable from static and non-static methods"]

@@ -1,0 +1,7 @@
+flowchart TD
+  A["11000110"] -->|"#gt;#gt; signed right shift:<br/>fill MSB with the sign bit"| A1["11100011"]
+  A -->|"#gt;#gt;#gt; unsigned right shift:<br/>fill MSB with 0"| A2["01100011"]
+  B["01000110"] -->|"#gt;#gt;"| B1["00100011"]
+  B -->|"#gt;#gt;#gt;"| B2["00100011"]
+  C["a = 4"] -->|"a #lt;#lt; 1 / a #lt;#lt; 2<br/>(doubles each time)"| C1["8 / 16"]
+  C -->|"a #gt;#gt; 1 / a #gt;#gt; 2<br/>(halves each time)"| C2["2 / 1"]

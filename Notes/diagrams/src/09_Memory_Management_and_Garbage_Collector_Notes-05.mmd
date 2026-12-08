@@ -1,0 +1,14 @@
+flowchart TD
+  subgraph S1["Step 1: 5 objects created"]
+    A["Eden: O1 O2 O3 O4 O5"]
+  end
+  subgraph S2["Step 2: minor GC, O2 and O5 have no reference"]
+    B["Eden: empty<br/>S0: O1 (age 1), O3 (age 1), O4 (age 1)"]
+  end
+  subgraph S3["Step 3: O6, O7 created, then minor GC, O4 and O7 have no reference"]
+    C["Eden: empty<br/>S0: empty<br/>S1: O1 (age 2), O3 (age 2), O6 (age 1)"]
+  end
+  subgraph S4["Step 4: O8, O9 created, threshold age = 3, O3 and O8 have no reference"]
+    D["Eden: empty, S1: empty<br/>S0: O6 (age 2), O9 (age 1)<br/>Old generation: O1 (age 3, promoted)"]
+  end
+  S1 --> S2 --> S3 --> S4

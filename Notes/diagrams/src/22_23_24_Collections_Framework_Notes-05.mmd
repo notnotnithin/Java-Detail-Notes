@@ -1,0 +1,3 @@
+flowchart TD
+  C["Comparator (separate class or lambda)<br/>int compare(T o1, T o2)<br/>sorting logic lives OUTSIDE the class<br/>many different orders possible"] --> R["returns positive / 0 / negative<br/>positive means swap"]
+  P["Comparable (implemented by the class itself)<br/>int compareTo(T other)<br/>one natural order built into the class"] --> R

@@ -1,0 +1,3 @@
+flowchart LR
+  B["byte (1 byte)"] --> S["short (2 bytes)"] --> I["int (4 bytes)"] --> L["long (8 bytes)"]
+  L -.->|"narrowing:<br/>explicit cast (byte) x"| B

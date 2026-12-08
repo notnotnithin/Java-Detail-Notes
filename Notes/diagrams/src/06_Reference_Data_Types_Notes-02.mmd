@@ -1,0 +1,13 @@
+flowchart LR
+  S1["s1"]
+  S2["s2"]
+  S3["s3 = new String(#quot;hello#quot;)"]
+  subgraph Heap["Heap"]
+    subgraph Pool["String Constant Pool"]
+      H["#quot;hello#quot;"]
+    end
+    O["separate String object #quot;hello#quot;"]
+  end
+  S1 --> H
+  S2 --> H
+  S3 --> O

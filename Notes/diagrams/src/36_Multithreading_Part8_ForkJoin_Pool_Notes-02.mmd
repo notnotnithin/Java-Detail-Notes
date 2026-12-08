@@ -1,0 +1,8 @@
+flowchart TD
+  T["ComputeSumTask 0..100"] --> A["0..50"]
+  T --> B["50..100"]
+  A --> A1["0..25"]
+  A --> A2["25..50"]
+  B --> B1["50..75"]
+  B --> B2["75..100"]
+  A1 --> N["... until size #lt;= threshold, then add directly"]

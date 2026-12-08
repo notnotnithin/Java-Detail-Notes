@@ -1,0 +1,6 @@
+flowchart TD
+  S["switch (obj)"] --> C["Classic switch: int, short, byte, char, wrappers, enum, String. No change."]
+  S --> P["Pattern matching switch: case Type var -#gt; classes, interfaces, abstract types, wrapper objects"]
+  P --> G["guarded: case String s when (...)"]
+  P --> N["null handled: default catches null"]
+  P --> D["dominance: a general type must come after its subtypes"]

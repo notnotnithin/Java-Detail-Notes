@@ -1,0 +1,4 @@
+flowchart TD
+  S["interface Shape<br/>computeArea()"] --> R["class Rectangle implements Shape (concrete)"]
+  C["abstract class Car<br/>abstract pressBreak(), pressClutch()<br/>concrete getNumberOfWheels()"] --> L["abstract class LuxuryCar extends Car<br/>implements pressBreak()<br/>adds abstract pressDualBreakSystem()"]
+  L --> A["class Audi extends LuxuryCar (concrete)<br/>implements pressClutch() and pressDualBreakSystem()"]

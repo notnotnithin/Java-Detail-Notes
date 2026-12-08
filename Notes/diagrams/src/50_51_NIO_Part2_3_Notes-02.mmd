@@ -1,0 +1,8 @@
+stateDiagram-v2
+  [*] --> WRITE : allocate(6) position=0 limit=6 capacity=6
+  WRITE --> WRITE : put(...) position moves forward
+  WRITE --> READ : flip() limit=position, position=0
+  READ --> READ : get() position moves forward until position==limit
+  READ --> READ : rewind() position=0 only
+  READ --> WRITE : clear() position=0, limit=capacity
+  READ --> WRITE : compact() keep unread bytes, position after them

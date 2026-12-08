@@ -1,0 +1,12 @@
+flowchart TD
+  S["Shape (sealed interface) permits Circle, Polygon, AbstractShape"]
+  S --> P["Polygon (non-sealed interface)"]
+  S --> A["AbstractShape (sealed abstract class) permits Rectangle, Triangle"]
+  S --> C["Circle (final class)"]
+  P --> H["Hexagon (class)"]
+  H -.->|"further subclass allowed"| HM["..."]
+  A --> R["Rectangle (final class)"]
+  A --> T["Triangle (non-sealed class)"]
+  R -.->|"no further subclass"| RX["x"]
+  T --> ET["EquilateralTriangle (class)"]
+  C -.->|"no further subclass"| CX["x"]

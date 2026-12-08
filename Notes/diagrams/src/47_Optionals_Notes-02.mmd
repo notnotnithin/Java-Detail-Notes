@@ -1,0 +1,6 @@
+flowchart LR
+  C["findFromCache()"] -->|"found"| S["stop, value returned"]
+  C -->|"empty"| M[".or(() -#gt; findFromMainDatabase())"]
+  M -->|"found"| S
+  M -->|"empty"| B[".or(() -#gt; findFromBackupDB())"]
+  B --> S

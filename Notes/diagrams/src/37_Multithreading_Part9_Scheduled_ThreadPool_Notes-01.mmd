@@ -1,0 +1,13 @@
+gantt
+  title scheduleAtFixedRate vs scheduleWithFixedDelay (task takes 2s, period/delay 5s)
+  dateFormat ss
+  axisFormat %S
+  tickInterval 1second
+  section FixedRate
+  run 1 :r1, 00, 2s
+  run 2 :r2, 05, 2s
+  run 3 :r3, 10, 2s
+  section FixedDelay
+  run 1 :d1, 00, 2s
+  run 2 :d2, 07, 2s
+  run 3 :d3, 14, 2s

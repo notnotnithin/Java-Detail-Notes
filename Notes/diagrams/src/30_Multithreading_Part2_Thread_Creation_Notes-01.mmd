@@ -1,0 +1,4 @@
+flowchart TD
+  R["interface Runnable<br/>run()"] -->|"implements"| T["class Thread<br/>init(), run(), sleep(), start(), stop(), interrupt() ..."]
+  R -->|"way 1: implements"| M1["MyClass implements Runnable<br/>run()"]
+  T -->|"way 2: extends"| M2["MyClass extends Thread<br/>run()"]

@@ -1,0 +1,7 @@
+flowchart TD
+  U["List#lt;?#gt;<br/>unbounded, read only"] -.-> O["Object"]
+  O --> V["Vehicle"]
+  X["List#lt;? extends Vehicle#gt;<br/>Vehicle and below (Bus, Car)"] -.-> V
+  S["List#lt;? super Vehicle#gt;<br/>Vehicle and above (Vehicle, Object)"] -.-> V
+  V --> B["Bus"]
+  V --> C["Car"]

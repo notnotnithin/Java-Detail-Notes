@@ -1,0 +1,4 @@
+flowchart TD
+  P["@MyAnnotation on ParentClass"] --> C["ChildClass extends ParentClass"]
+  C -->|"annotation has @Inherited"| Y["new ChildClass().getClass().getAnnotation(...) returns the annotation"]
+  C -->|"no @Inherited"| N["returns null"]

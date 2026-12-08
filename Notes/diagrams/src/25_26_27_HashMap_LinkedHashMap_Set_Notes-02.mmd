@@ -1,0 +1,11 @@
+flowchart TD
+  subgraph L["LinkedHashMap adds before / after pointers (double linked list)"]
+    A["1 A"] --> B["21 B"] --> C["23 C"] --> D["141 D"] --> E["25 E"]
+  end
+  subgraph H["Entry[] buckets of a HashMap"]
+    direction LR
+    B0["bucket 0: key 1 'A' -#gt; key 21 'B'"]
+    B1["bucket 1: key 23 'C' -#gt; key 25 'E'"]
+    B3["bucket 3: key 141 'D'"]
+  end
+  L ~~~ H

@@ -1,0 +1,3 @@
+flowchart LR
+  S["RetentionPolicy.SOURCE<br/>discarded by the compiler,<br/>not in the .class file"] --> C["RetentionPolicy.CLASS<br/>kept in the .class file,<br/>ignored by the JVM at runtime"]
+  C --> R["RetentionPolicy.RUNTIME<br/>kept in the .class file<br/>and readable at runtime with reflection"]

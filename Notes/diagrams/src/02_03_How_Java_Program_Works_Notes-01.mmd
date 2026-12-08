@@ -1,0 +1,9 @@
+flowchart TB
+  subgraph JDK["JDK = JRE + compiler (javac) + debugger + dev tools"]
+    subgraph JRE["JRE = JVM + class libraries"]
+      JVM["JVM<br/>(runs bytecode, has the JIT compiler)"]
+      LIB["Class libraries"]
+    end
+    DEV["javac, debugger, other dev components"]
+  end
+  JRE ~~~ DEV

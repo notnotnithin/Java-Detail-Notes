@@ -1,0 +1,11 @@
+flowchart LR
+  N["NEW<br/>created, just an object"] -->|"start()"| R["RUNNABLE<br/>waiting for CPU"]
+  R -->|"gets CPU: run()"| U["RUNNING<br/>got CPU"]
+  U -->|"yield()"| R
+  U -->|"run() finishes"| T["TERMINATED"]
+  R -->|"I/O task or lock needed"| B["BLOCKED"]
+  B -->|"I/O done / lock acquired"| R
+  U -->|"wait()"| W["WAITING"]
+  W -->|"notify() / notifyAll()"| R
+  U -->|"sleep() / join()"| TW["TIMED WAITING"]
+  TW -->|"sleep time expires /<br/>join complete"| R

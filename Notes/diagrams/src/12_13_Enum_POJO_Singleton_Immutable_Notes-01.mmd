@@ -1,0 +1,6 @@
+flowchart TD
+  R["Request / data received by a component"] -->|"map into"| P["POJO: Student"]
+  P --- V["variables: name, rollNumber, address"]
+  P --- G["public getters and setters"]
+  P --- C["public default constructor, no annotations, no extends / implements"]
+  P -->|"all other classes<br/>understand and use it"| O["other classes"]

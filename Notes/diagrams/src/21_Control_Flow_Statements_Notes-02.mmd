@@ -1,0 +1,9 @@
+flowchart TD
+  S["switch (expression)"] --> C1{"case value1?"}
+  C1 -->|"yes"| A1["code"] --> K1["break"]
+  C1 -->|"no"| C2{"case value2?"}
+  C2 -->|"yes"| A2["code"] --> K2["break"]
+  C2 -->|"no"| D["default"] --> A3["code"] --> K3["break (optional)"]
+  K1 --> E["End of switch"]
+  K2 --> E
+  K3 --> E

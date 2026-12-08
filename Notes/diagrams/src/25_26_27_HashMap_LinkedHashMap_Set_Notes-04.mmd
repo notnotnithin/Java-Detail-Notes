@@ -1,0 +1,5 @@
+flowchart LR
+  S1["set1 = [12, 11, 33, 4]"] --- S2["set2 = [11, 9, 88, 10, 5, 12]"]
+  S2 --> U["addAll: UNION<br/>[33, 4, 5, 88, 9, 10, 11, 12]"]
+  S2 --> I["retainAll: INTERSECTION<br/>[11, 12]"]
+  S2 --> D["removeAll: DIFFERENCE (set1 - set2)<br/>[33, 4]"]

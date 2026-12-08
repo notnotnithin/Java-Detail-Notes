@@ -1,0 +1,4 @@
+flowchart TD
+  A["Car audiCarObj = new Car() { @Override pressBreak() {...} };"]
+  A --> B["1. compiler creates a sub class<br/>(name decided by the compiler, e.g. Test$1)"]
+  B --> C["2. creates an object of that sub class<br/>and assigns its reference to audiCarObj"]

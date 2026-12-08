@@ -1,0 +1,8 @@
+flowchart TD
+  M["Map"] --> SM["SequencedMap"]:::hl
+  M --> HM["HashMap"]
+  M --> HT["HashTable"]
+  SM --> SoM["SortedMap"]
+  SM --> LHM["LinkedHashMap"]
+  SoM --> NM["NavigableMap"] --> TM["TreeMap"]
+  classDef hl fill:#ffe8a3,stroke:#8a6d00,stroke-width:3px,color:#333

@@ -1,0 +1,9 @@
+flowchart LR
+  subgraph D["With a default method"]
+    D1["interface Bird { canFly(); default int getMinimumFlyHeight() { return 100; } }"] --> D2["Eagle, Sparrow stay unchanged<br/>eagleObj.getMinimumFlyHeight() returns 100"]
+  end
+  subgraph B["Before Java 8"]
+    B1["interface Bird { canFly(); }"] --> B2["Eagle, Sparrow implement canFly()"]
+    B3["add getMinimumFlyHeight() to Bird"] --> B4["every implementing class must be changed"]
+  end
+  D ~~~ B

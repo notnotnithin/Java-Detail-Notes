@@ -1,0 +1,6 @@
+flowchart TD
+  A["Before: [X marked] [live] [X marked] [live] [X marked] [live]"]
+  B["After sweep: [free] [live] [free] [live] [free] [live]"]
+  C["After compaction: [live] [live] [live] [free] [free] [free]"]
+  A -->|"sweep:<br/>delete marked objects"| B
+  B -->|"compact:<br/>move survivors together"| C

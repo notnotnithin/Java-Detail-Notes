@@ -1,0 +1,12 @@
+flowchart LR
+  subgraph V["Virtual threads: many VTs on few carrier OS threads"]
+    V1["VT"] --> C1["OS carrier 1"]
+    V2["VT"] --> C1
+    V3["VT"] --> C2["OS carrier 2"]
+    VB["VT blocked on DB call, unmounted"]
+  end
+  subgraph P["Platform threads: 1 Java thread = 1 OS thread"]
+    P1["PT 1"] --> O1["OS thread 1"]
+    P2["PT 2"] --> O2["OS thread 2"]
+  end
+  V ~~~ P

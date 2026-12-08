@@ -1,0 +1,8 @@
+flowchart TD
+  U["User"] -->|"applyBrake()"| I["interface Car<br/>applyBrake(), incSpeed(), handbrake()"]
+  I --> Impl["class CarImp implements Car"]
+  subgraph hidden["Hidden from the user"]
+    S1["step-1"] --> S2["step-2"] --> S3["step-3"]
+  end
+  Impl --> S1
+  S3 --> Stop["Car stops"]

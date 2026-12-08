@@ -1,0 +1,26 @@
+classDiagram
+  class SequencedCollection {
+    +addFirst(E e)
+    +addLast(E e)
+    +getFirst() E
+    +getLast() E
+    +removeFirst() E
+    +removeLast() E
+    +reversed() SequencedCollection
+  }
+  class SequencedSet {
+    +reversed() SequencedSet
+  }
+  class SequencedMap {
+    +firstEntry()
+    +lastEntry()
+    +pollFirstEntry()
+    +pollLastEntry()
+    +putFirst(k, v)
+    +putLast(k, v)
+    +sequencedKeySet()
+    +sequencedValues()
+    +sequencedEntrySet()
+    +reversed() SequencedMap
+  }
+  SequencedCollection <|-- SequencedSet

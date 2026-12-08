@@ -1,0 +1,8 @@
+flowchart TD
+  P["Process reads byte at virtual address 0x7100"] --> C["CPU asks MMU: physical address?"]
+  C --> Q{"mapping in the process page table?"}
+  Q -->|"yes"| R["physical address = base physical address + offset, read from RAM"]
+  Q -->|"no: page fault"| V["OS checks VMA: is 0x7100 in this process range (0x7000 - 0x40007000)?"]
+  V --> L["OS loads page 0 of file.txt from disk into RAM, e.g. at 0xB000"]
+  L --> S["OS stores the mapping page 0 = 0xB000 in the page table"]
+  S --> R

@@ -1,0 +1,21 @@
+flowchart TD
+  subgraph DW["do-while loop"]
+    DI["init before"] --> DB["body + update"]
+    DB --> DC{"condition?"}
+    DC -->|"true"| DB
+    DC -->|"false"| DX["exit (body ran at least once)"]
+  end
+  subgraph WL["while loop"]
+    WI["init before"] --> WC{"condition?"}
+    WC -->|"true"| WB["body + update"]
+    WB --> WC
+    WC -->|"false"| WX["exit"]
+  end
+  subgraph FL["for loop"]
+    FI["init"] --> FC{"condition?"}
+    FC -->|"true"| FB["body"]
+    FC -->|"false"| FX["exit"]
+    FB --> FU["increment / decrement"]
+    FU --> FC
+  end
+  DW ~~~ WL ~~~ FL

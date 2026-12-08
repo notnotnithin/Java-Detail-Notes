@@ -1,0 +1,5 @@
+flowchart LR
+  M["main thread: submit(task)"] --> W["worker thread runs the task"]
+  M -->|"keeps working"| C["main continues processing"]
+  W --> F["Future object<br/>isDone(), get(), cancel()"]
+  C -->|"asks"| F

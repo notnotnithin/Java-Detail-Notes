@@ -1,0 +1,22 @@
+flowchart TD
+  It["Iterable"] --> Co["Collection"]
+  Co --> SC["SequencedCollection"]:::hl
+  Co --> Q["Queue"]
+  Co --> S["Set"]
+  SC --> L["List"]
+  SC --> D["Deque"]
+  SC --> SS["SequencedSet"]:::hl
+  Q --> D
+  Q --> PQ["PriorityQueue"]
+  S --> SS
+  S --> HS["HashSet"]
+  L --> AL["ArrayList"]
+  L --> V["Vector"]
+  L --> LL["LinkedList"]
+  D --> LL
+  D --> AD["ArrayDeque"]
+  SS --> SoS["SortedSet"]
+  SS --> LHS["LinkedHashSet"]
+  V --> St["Stack"]
+  SoS --> NS["NavigableSet"] --> TS["TreeSet"]
+  classDef hl fill:#ffe8a3,stroke:#8a6d00,stroke-width:3px,color:#333

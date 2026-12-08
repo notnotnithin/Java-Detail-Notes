@@ -1,0 +1,8 @@
+flowchart TD
+  D["@Data"]
+  D --> A["@ToString"]
+  D --> B["@EqualsAndHashCode"]
+  D --> C["@Getter on all fields"]
+  D --> E["@Setter on non-final fields"]
+  D --> F["@RequiredArgsConstructor"]
+  V["@Value = immutable @Data: private final fields, no setters, final class"]

@@ -1,0 +1,13 @@
+flowchart TD
+  PM["Physical memory (total JVM heap allocated)"]
+  subgraph P1["Process 1 = JVM instance 1"]
+    H1["Heap (shared by threads of this process)"] --- CD["Code segment + Data segment (shared)"]
+    CD --- T1["Thread 1: own register, stack, counter"]
+    CD --- T2["Thread 2: own register, stack, counter"]
+    CD --- T3["Thread 3: own register, stack, counter"]
+  end
+  subgraph P2["Process 2 = JVM instance 2 (its own heap, code, data)"]
+    H2["Heap"] --- TT["Thread 1, 2, 3 ..."]
+  end
+  PM --- H1
+  PM --- H2

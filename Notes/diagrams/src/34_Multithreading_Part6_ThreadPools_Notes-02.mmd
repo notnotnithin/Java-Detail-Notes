@@ -1,0 +1,6 @@
+flowchart TD
+  E["interface Executor"] -->|"extends"| ES["interface ExecutorService"]
+  ES -->|"implements"| TP["ThreadPoolExecutor"]
+  ES -->|"implements"| FJ["ForkJoinPool"]
+  ES -->|"extends"| SES["interface ScheduledExecutorService"]
+  SES -->|"implements"| STP["ScheduledThreadPoolExecutor"]

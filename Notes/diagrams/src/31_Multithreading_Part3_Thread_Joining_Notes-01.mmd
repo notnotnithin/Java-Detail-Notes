@@ -1,0 +1,9 @@
+sequenceDiagram
+  participant T1 as Thread T1
+  participant T2 as Thread T2
+  participant R1 as Resource R1
+  T1->>R1: acquires lock R1
+  T2->>T2: sleep(1000)
+  Note over T1: some other thread calls T1.suspend() while T1 holds R1
+  T2->>R1: wants lock R1
+  Note over T1,R1: T2 waits for a lock that T1 will never release,<br/>because T1 is suspended and suspend() does not release locks

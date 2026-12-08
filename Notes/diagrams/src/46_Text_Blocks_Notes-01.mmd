@@ -1,0 +1,6 @@
+flowchart TD
+  S["Text block source"] --> A["1. opening delimiter: nothing after the opening quotes on that line"]
+  A --> B["2. strip common leading spaces (leftmost text or closing delimiter decides)"]
+  B --> C["3. strip trailing spaces on each line (unless #92;s)"]
+  C --> D["4. each line break becomes #92;#8288;n<br/>(unless line ends with #92;)"]
+  D --> E["compiled into an ordinary String"]

@@ -1,0 +1,20 @@
+flowchart TD
+  It["Iterable (interface)"]:::iface --> Co["Collection (interface)"]:::iface
+  Co --> Se["Set (interface)"]:::iface
+  Co --> Qu["Queue (interface)"]:::iface
+  Co --> Li["List (interface)"]:::iface
+  TS["TreeSet"]:::cls -->|"implements"| NS["NavigableSet"]:::iface
+  NS -->|"extends"| SS["SortedSet"]:::iface
+  SS -->|"extends"| Se
+  HS["HashSet"]:::cls -->|"implements"| Se
+  LHS["LinkedHashSet"]:::cls -->|"implements"| Se
+  PQ["PriorityQueue"]:::cls -->|"implements"| Qu
+  AD["ArrayDeque"]:::cls -->|"implements"| De["Deque (interface)"]:::iface
+  LL["LinkedList"]:::cls -->|"implements"| De
+  De -->|"extends"| Qu
+  LL -->|"implements"| Li
+  AL["ArrayList"]:::cls -->|"implements"| Li
+  St["Stack"]:::cls -->|"extends"| Ve["Vector"]:::cls
+  Ve -->|"implements"| Li
+  classDef iface fill:#dbeafe,stroke:#2563eb,color:#333
+  classDef cls fill:#ede9fe,stroke:#7c3aed,color:#333

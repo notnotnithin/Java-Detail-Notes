@@ -1,0 +1,4 @@
+flowchart LR
+  A["Application submitting new tasks"] --> Q["Task queue: Task n ... Task3, Task2, Task1"]
+  Q --> P["Thread pool<br/>Thread 1, Thread 2 ... Thread n (workers)"]
+  P -->|"task done: worker goes back to the pool<br/>and waits for the next task"| Q

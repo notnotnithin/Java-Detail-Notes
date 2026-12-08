@@ -1,0 +1,8 @@
+flowchart LR
+  subgraph R["Reading text"]
+    R1["BufferedReader (readLine)"] --> R2["InputStreamReader (bytes to chars, UTF-8)"] --> R3["BufferedInputStream"] --> R4["FileInputStream (bytes from file)"]
+  end
+  subgraph W["Writing text"]
+    W1["BufferedWriter"] --> W2["OutputStreamWriter (chars to bytes, UTF-8)"] --> W3["BufferedOutputStream"] --> W4["FileOutputStream (bytes to file)"]
+  end
+  R ~~~ W

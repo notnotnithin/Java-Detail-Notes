@@ -1,0 +1,15 @@
+flowchart LR
+  subgraph Heap["Heap"]
+    direction TB
+    subgraph Young["Young generation"]
+      direction LR
+      E["Eden"]
+      S0["S0 (survivor)"]
+      S1["S1 (survivor)"]
+      E ~~~ S0 ~~~ S1
+    end
+    Old["Old generation"]
+    Young ~~~ Old
+  end
+  NH["Non-heap: Metaspace<br/>(called PermGen before Java 8)"]
+  Heap ~~~ NH

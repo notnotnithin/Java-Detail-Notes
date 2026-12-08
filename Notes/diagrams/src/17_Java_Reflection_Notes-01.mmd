@@ -1,0 +1,5 @@
+flowchart LR
+  L["Bird.class loaded by the JVM"] --> C["Class object for Bird<br/>(metadata: methods, fields, constructors, modifiers, interfaces)"]
+  F["Class.forName(#quot;Bird#quot;)"] --> C
+  B["Bird.class"] --> C
+  G["birdObj.getClass()"] --> C

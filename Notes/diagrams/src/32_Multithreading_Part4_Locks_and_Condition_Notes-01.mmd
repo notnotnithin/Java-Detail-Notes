@@ -1,0 +1,7 @@
+flowchart TD
+  S["synchronized<br/>implicit monitor lock, released automatically"] --- L["java.util.concurrent.locks (explicit, you lock and unlock)"]
+  L --> R["ReentrantLock<br/>one thread at a time"]
+  L --> RW["ReentrantReadWriteLock<br/>many readers OR one writer"]
+  L --> SL["StampedLock<br/>read / write + optimistic read"]
+  L --> SE["Semaphore (java.util.concurrent)<br/>N permits: up to N threads at once"]
+  L --> C["Condition: await() = wait(), signal() = notify()"]

@@ -1,0 +1,7 @@
+flowchart TD
+  P["Two parents with the same default method canBreathe()<br/>Bird, LivingThing"] --> E["class Eagle implements Bird, LivingThing"]
+  E -->|"compile error unless"| O["Eagle overrides canBreathe()"]
+  B["interface Bird extends LivingThing"]
+  B --> W1["1st way: Bird does not mention it, Eagle inherits the default"]
+  B --> W2["2nd way: Bird re-declares it as abstract, Eagle must implement it"]
+  B --> W3["3rd way: Bird overrides it as default and can call LivingThing.super.canBreathe()"]

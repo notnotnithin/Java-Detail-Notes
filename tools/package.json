@@ -1,0 +1,8 @@
+{
+  "name": "java-notes-diagram-tools",
+  "private": true,
+  "description": "Pinned Mermaid used by render_mermaid.py to render Notes/diagrams/src/*.mmd",
+  "dependencies": {
+    "mermaid": "12.4.1"
+  }
+}

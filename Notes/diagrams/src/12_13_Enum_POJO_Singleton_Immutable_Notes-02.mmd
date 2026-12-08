@@ -1,0 +1,7 @@
+flowchart TD
+  E["enum EnumWithCustomValues"]
+  E --> M["MONDAY(101, 1st Day Of the Week)"]
+  E --> T["TUESDAY(102, 2nd Day Of the Week)"]
+  E --> W["WEDNESDAY(103, 3rd Day ...)"]
+  E --> S["... SUNDAY(107, 7th Day Of the Week)"]
+  E --- N["every constant is an object of the enum, built by the parameterised constructor<br/>values() lists them, ordinal() is the position, valueOf(name) finds one, name() returns the name"]

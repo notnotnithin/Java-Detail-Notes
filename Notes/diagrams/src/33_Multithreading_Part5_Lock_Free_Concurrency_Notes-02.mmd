@@ -1,0 +1,5 @@
+flowchart TD
+  C["CAS(memory location, expected value, new value)"] --> Q{"current value == expected value?"}
+  Q -->|"yes"| W["write the new value<br/>operation succeeded"]
+  Q -->|"no<br/>(another thread changed it)"| R["do not write, read the value again and retry"]
+  R --> C

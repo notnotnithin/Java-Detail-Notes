@@ -1,0 +1,5 @@
+flowchart TD
+  A["Annotations"] --> P["Pre-defined annotations"]
+  A --> C["Custom / user defined annotations<br/>public @interface MyCustomAnnotation"]
+  P --> M["Used on annotations (meta-annotations)<br/>@Target, @Retention, @Documented, @Inherited, @Repeatable (Java 8)"]
+  P --> J["Used on Java code (classes, methods ...)<br/>@Deprecated, @Override, @SuppressWarnings, @FunctionalInterface, @SafeVarargs"]

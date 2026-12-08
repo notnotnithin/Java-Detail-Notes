@@ -1,0 +1,8 @@
+flowchart TD
+  HM["HashMap"]:::cls -->|"implements"| M["Map (interface)"]:::iface
+  HT["HashTable"]:::cls -->|"implements"| M
+  LHM["LinkedHashMap"]:::cls -->|"implements"| M
+  M --> SM["SortedMap (interface)"]:::iface
+  TM["TreeMap"]:::cls -->|"implements"| SM
+  classDef iface fill:#dbeafe,stroke:#2563eb,color:#333
+  classDef cls fill:#ede9fe,stroke:#7c3aed,color:#333

@@ -1,0 +1,5 @@
+flowchart TD
+  F["@FunctionalInterface Bird { void canFly(String val); }"]
+  F --> A["1. Using implements<br/>class Eagle implements Bird"]
+  F --> B["2. Using an anonymous class<br/>new Bird() { public void canFly(String val) {...} }"]
+  F --> C["3. Using a lambda expression<br/>(String value) -#gt; { ... }"]

@@ -1,0 +1,14 @@
+classDiagram
+  class Buffer {
+    int position; int limit; int capacity
+  }
+  class ByteBuffer {
+    <<abstract>>
+  }
+  class HeapByteBuffer
+  class DirectByteBuffer
+  class MappedByteBuffer
+  Buffer <|-- ByteBuffer
+  ByteBuffer <|-- HeapByteBuffer : buffer in Heap memory (allocate)
+  ByteBuffer <|-- DirectByteBuffer : buffer in Native memory (allocateDirect)
+  ByteBuffer <|-- MappedByteBuffer : no buffer, served from OS page cache

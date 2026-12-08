@@ -1,0 +1,10 @@
+flowchart LR
+  subgraph C1["Core 1"]
+    T1["Thread T1"] --> L1["L1 cache: DBConnection object (not yet synced)"]
+  end
+  subgraph C2["Core 2"]
+    T2["Thread T2"] --> L2["L1 cache: still sees null"]
+  end
+  L1 --> MM["Main memory: no object yet"]
+  L2 --> MM
+  MM --> R["T2 creates a second object although double checked locking is used<br/>fix: declare the field volatile"]

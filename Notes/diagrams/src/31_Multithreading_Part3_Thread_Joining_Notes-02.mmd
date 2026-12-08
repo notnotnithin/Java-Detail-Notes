@@ -1,0 +1,10 @@
+sequenceDiagram
+  participant Main
+  participant T1
+  participant T2
+  Main->>T1: create and start
+  Main->>T2: create and start
+  Main->>T1: t1.join(): main blocks here
+  T1-->>Main: T1 finished, main continues
+  Main->>T2: t2.join()
+  T2-->>Main: T2 finished, main continues

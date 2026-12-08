@@ -1,0 +1,4 @@
+flowchart TD
+  U1["Use case 1: functional interface extends a non-functional interface"] --> R1["OK only if the parent's method is default<br/>(otherwise 2 abstract methods)"]
+  U2["Use case 2: interface (without annotation) extends a functional interface"] --> R2["OK, but it is no longer functional and cannot be used with a lambda"]
+  U3["Use case 3: functional interface extends a functional interface"] --> R3["OK only if the child adds no new abstract method<br/>(it may re-declare the same one)"]

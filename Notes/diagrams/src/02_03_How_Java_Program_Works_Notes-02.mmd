@@ -1,0 +1,4 @@
+flowchart LR
+  A["Java Program<br/>Hello.java"] -->|"javac (compiler)"| B["Bytecode<br/>Hello.class"]
+  B -->|"JVM (JIT compiler)"| C["Machine code"]
+  C -->|"CPU"| D["Output"]

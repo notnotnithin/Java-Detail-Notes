@@ -1,0 +1,9 @@
+flowchart TD
+  T["Types of methods"] --> S["System defined<br/>e.g. Math.sqrt()"]
+  T --> U["User defined"]
+  U --> M1["Overloaded<br/>same name, different arguments, same class"]
+  U --> M2["Overridden<br/>child has same method as parent"]
+  U --> M3["Static<br/>belongs to the class"]
+  U --> M4["Final<br/>cannot be overridden"]
+  U --> M5["Abstract<br/>declaration only, body in child"]
+  U --> M6["Varargs<br/>int... values"]

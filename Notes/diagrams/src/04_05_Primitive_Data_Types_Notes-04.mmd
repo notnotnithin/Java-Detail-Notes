@@ -1,0 +1,5 @@
+flowchart TD
+  N["4.125"] --> S1["Step 1: binary<br/>100.001"]
+  S1 --> S2["Step 2: normalise<br/>1.00001 x 2^2"]
+  S2 --> S3["Step 3: add bias<br/>127 + 2 = 129 = 10000001"]
+  S3 --> S4["Step 4: fill the 32 bits<br/>0 | 10000001 | 00001000...0"]

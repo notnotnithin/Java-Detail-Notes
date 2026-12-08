@@ -1,0 +1,28 @@
+flowchart LR
+  subgraph Stack["Stack (one per thread, LIFO)"]
+    direction TB
+    SL2["stringLiteral2"]
+    SL["stringLiteral"]
+    SL3["stringLiteral3"]
+    MO["memObj"]
+    PO2["personObj2"]
+    PO["personObj"]
+    POb["personObj"]
+    PV["primitiveVariable1 = 10"]
+  end
+  subgraph Heap["Heap (shared by all threads)"]
+    direction TB
+    subgraph Pool["String Constant Pool"]
+      S24["#quot;24#quot;"]
+    end
+    SO["String object #quot;24#quot;<br/>(new String)"]
+    MM["MemoryManagement object"]
+    P["Person object"]
+  end
+  SL2 --> S24
+  SL --> S24
+  SL3 --> SO
+  MO --> MM
+  PO2 --> P
+  PO --> P
+  POb --> P

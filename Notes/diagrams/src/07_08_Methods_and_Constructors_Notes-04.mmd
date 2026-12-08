@@ -1,0 +1,4 @@
+flowchart TD
+  A["new Child()"] --> B["Child constructor starts"]
+  B -->|"super()<br/>(added by Java if not written)"| C["Parent constructor runs first"]
+  C --> D["Child constructor body runs"]

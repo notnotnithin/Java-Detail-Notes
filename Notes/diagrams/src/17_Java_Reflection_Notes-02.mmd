@@ -1,0 +1,6 @@
+flowchart TD
+  E["Class eagleClass = Eagle.class"]
+  E --> M["Methods<br/>getMethods() public (incl. inherited)<br/>getDeclaredMethods() all of this class<br/>getMethod(name, types).invoke(obj, args)"]
+  E --> F["Fields<br/>getFields() public<br/>getDeclaredFields() public and private<br/>getDeclaredField(name), setAccessible(true), set(obj, value), get(obj)"]
+  E --> C["Constructors<br/>getConstructors() public<br/>getDeclaredConstructors() incl. private<br/>setAccessible(true), newInstance()"]
+  E --> O["Others<br/>getName(), getModifiers(), getInterfaces(), getSuperclass(), getPackage()"]

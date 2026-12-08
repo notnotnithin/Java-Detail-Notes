@@ -1,0 +1,13 @@
+flowchart TD
+  T["Task"] -->|"fork()"| A["Sub-task"]
+  T -->|"fork()"| B["Sub-task"]
+  A --> A1["Sub-task"]
+  A --> A2["Sub-task"]
+  B --> B1["Sub-task"]
+  B --> B2["Sub-task"]
+  A1 --> JA["Join sub-task results"]
+  A2 --> JA
+  B1 --> JB["Join sub-task results"]
+  B2 --> JB
+  JA --> O["output"]
+  JB --> O

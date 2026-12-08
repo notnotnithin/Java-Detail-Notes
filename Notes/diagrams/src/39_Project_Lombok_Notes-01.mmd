@@ -1,0 +1,3 @@
+flowchart LR
+  S["TestPojo.java with @Getter, @Setter ..."] --> J["javac + Lombok annotation processor"] --> C["TestPojo.class with getters, setters, equals, toString ..."]
+  S -.->|"IDE without plugin cannot see<br/>generated code: red error"| I["IDE"]

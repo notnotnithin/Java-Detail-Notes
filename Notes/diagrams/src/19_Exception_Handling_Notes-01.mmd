@@ -1,0 +1,5 @@
+flowchart TD
+  M3["method3(): exception happens here"] -->|"can method3 handle it?<br/>If no"| M2["method2()"]
+  M2 -->|"can method2 handle it?<br/>If no"| M1["method1()"]
+  M1 -->|"can method1 handle it?<br/>If no"| MA["main()"]
+  MA -->|"can main handle it? If no"| RT["Runtime system terminates the program abruptly<br/>and prints the stack trace"]

@@ -1,0 +1,5 @@
+flowchart TD
+  P["put(4,'SJ'), put(1,'PJ'), put(5,'KJ')"] --> R["node: key 4 'SJ'<br/>parent = null (root)"]
+  R -->|"left"| L["node: key 1 'PJ'<br/>left null, right null"]
+  R -->|"right"| Rt["node: key 5 'KJ'<br/>left null, right null"]
+  N["each node = Left | Parent | Key | Value | Right<br/>Red-Black tree: self balancing binary search tree, O(log n)"]

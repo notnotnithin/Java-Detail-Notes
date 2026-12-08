@@ -1,0 +1,10 @@
+flowchart LR
+  subgraph WI["With interfaces: allowed"]
+    IL["interface LandAnimal<br/>canBreathe()"] --> IC["class Crocodile implements LandAnimal, WaterAnimal<br/>one canBreathe() body serves both"]
+    IW["interface WaterAnimal<br/>canBreathe()"] --> IC
+  end
+  subgraph WC["With classes: not allowed (diamond problem)"]
+    CL["class LandAnimal<br/>canBreathe()"] --> CC["class Crocodile extends LandAnimal, WaterAnimal"]
+    CW["class WaterAnimal<br/>canBreathe()"] --> CC
+  end
+  WI ~~~ WC

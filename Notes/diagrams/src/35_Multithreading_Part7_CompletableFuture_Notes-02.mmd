@@ -1,0 +1,6 @@
+flowchart LR
+  S["supplyAsync(() -#gt; 'Concept and ')"]
+  S -->|"thenApply:<br/>same thread, uses the result"| A["'Concept and Coding'"]
+  S -->|"thenCompose:<br/>next step is another async task"| B["supplyAsync(... + 'Coding')"]
+  S -->|"thenAccept:<br/>end of chain, returns nothing"| C["prints 'All stages completed'"]
+  S -->|"thenCombine:<br/>merge with a second future"| D["10 + 'k' = '10k'"]

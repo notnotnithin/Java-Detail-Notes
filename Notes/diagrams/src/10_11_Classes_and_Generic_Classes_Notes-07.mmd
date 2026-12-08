@@ -1,0 +1,3 @@
+flowchart LR
+  G["Print#lt;T#gt;<br/>T value; T getPrintValue(); setPrintValue(T)"] -->|"compiler erases T"| E["Print<br/>Object value; Object getPrintValue(); setPrintValue(Object)"]
+  B["Print#lt;T extends Number#gt;"] -->|"erased to the bound"| EB["Print<br/>Number value; setPrintValue(Number)"]

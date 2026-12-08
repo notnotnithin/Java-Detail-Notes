@@ -1,0 +1,4 @@
+flowchart TD
+  S["Collection / array (data source)"] -->|"Step 1"| C["Create Stream"]
+  C -->|"Step 2"| I["Intermediate operations<br/>filter(), sorted(), map(), distinct() ...<br/>transform a stream into another stream<br/>LAZY: run only when a terminal operation is invoked"]
+  I -->|"Step 3"| T["Terminal operation<br/>collect(), reduce(), count() ...<br/>triggers the processing and produces the output<br/>stream is consumed, nothing more can be done on it"]

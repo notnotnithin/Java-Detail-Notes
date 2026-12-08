@@ -1,0 +1,8 @@
+sequenceDiagram
+  participant D as Disk / OS
+  participant N as Native memory (fixed address)
+  participant H as Heap buffer (GC may move it)
+  Note over N: 1. JVM allocates temporary space in native memory
+  D->>N: 2. OS writes the file data here (copy 1)
+  N->>H: 3. JVM copies native memory to heap (copy 2)
+  Note over N: 4. JVM discards the temporary native memory

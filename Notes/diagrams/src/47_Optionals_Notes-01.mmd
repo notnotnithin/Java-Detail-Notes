@@ -1,0 +1,9 @@
+flowchart LR
+  O["Optional#lt;T#gt;"]
+  O --> A["Create: of, ofNullable, empty"]
+  O --> B["Check: isPresent, isEmpty (Java 11)"]
+  O --> C["Retrieve: get, orElse, orElseGet, orElseThrow (Java 10), orElseThrow(Supplier)"]
+  O --> D["Transform: map, flatMap, filter"]
+  O --> E["Act: ifPresent, ifPresentOrElse (Java 9)"]
+  O --> F["Alternative: or (Java 9)"]
+  O --> G["Stream: stream() (Java 9)"]

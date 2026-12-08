@@ -1,0 +1,6 @@
+flowchart LR
+  V["empObject<br/>(variable, holds a reference)"]
+  subgraph H["Heap memory"]
+    O["Actual Employee object<br/>empId = 0"]
+  end
+  V -->|"reference"| O

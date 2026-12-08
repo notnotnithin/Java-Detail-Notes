@@ -1,0 +1,11 @@
+flowchart TD
+  S["Stack: bb, ib references"]
+  subgraph H["Heap"]
+    BB["ByteBuffer bb: position=0, limit=100, capacity=100"]
+    IB["IntBuffer ib: position=0, limit=25, capacity=25"]
+    A["shared byte[100]"]
+  end
+  S --> BB
+  S --> IB
+  BB --> A
+  IB --> A

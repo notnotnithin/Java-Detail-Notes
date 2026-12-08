@@ -1,0 +1,16 @@
+flowchart TD
+  subgraph Outer["class OuterClass"]
+    direction TB
+    IV["int instanceVariable"]
+    CV["static int classVariable"]
+    subgraph Nested["static class NestedClass"]
+      N1["can use classVariable only<br/>object made without an OuterClass object<br/>new OuterClass.NestedClass()"]
+    end
+    subgraph Inner["class InnerClass (member inner)"]
+      I1["can use instanceVariable and classVariable<br/>needs an OuterClass object<br/>outer.new InnerClass()"]
+    end
+    subgraph Method["method display()"]
+      L1["class LocalInnerClass<br/>visible only inside the method block"]
+    end
+    IV ~~~ CV ~~~ Nested ~~~ Inner ~~~ Method
+  end

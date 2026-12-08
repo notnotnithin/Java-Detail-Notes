@@ -1,0 +1,7 @@
+flowchart TD
+  T["class Teacher implements Person<br/>profession() returns teaching"] --> P["interface Person<br/>String profession()"]
+  E["class Engineer implements Person<br/>profession() returns software engineer"] --> P
+  RE["Person softwareEngineer (type: Person)"] -->|"reference"| EO["Engineer object (Heap)"]
+  RT["Person teacher (type: Person)"] -->|"reference"| TO["Teacher object (Heap)"]
+  N["new Person() is NOT allowed"]:::bad
+  classDef bad fill:#ffdede,stroke:#cc0000,color:#333

@@ -1,0 +1,8 @@
+flowchart TD
+  subgraph J16["Java 16"]
+    N1["obj instanceof String s"] -->|"true: s is cast and<br/>initialised automatically"| N2["use s inside the block only"]
+  end
+  subgraph B16["Before Java 16"]
+    O1["obj instanceof String"] --> O2["String s = (String) obj (manual cast)"] --> O3["use s"]
+  end
+  J16 ~~~ B16

@@ -1,0 +1,17 @@
+classDiagram
+  class OutputStream {
+    <<abstract>>
+  }
+  class FileOutputStream {
+    writes bytes to a file
+  }
+  class FilterOutputStream {
+    <<decorator base class>>
+  }
+  class BufferedOutputStream
+  class DataOutputStream
+  OutputStream <|-- FileOutputStream
+  OutputStream <|-- FilterOutputStream
+  OutputStream --o FilterOutputStream : has-a
+  FilterOutputStream <|-- BufferedOutputStream
+  FilterOutputStream <|-- DataOutputStream

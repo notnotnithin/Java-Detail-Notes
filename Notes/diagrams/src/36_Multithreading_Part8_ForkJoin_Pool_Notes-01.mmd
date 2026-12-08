@@ -1,0 +1,5 @@
+flowchart TD
+  Q["Submission queue"] --> T2["Thread 2 + its own deque"]
+  Q --> T3["Thread 3 + its own deque"]
+  Q --> T1["Thread 1 + its own deque"]
+  T3 -.->|"idle: steals a task<br/>from the back"| T1

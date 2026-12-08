@@ -1,0 +1,14 @@
+flowchart LR
+  subgraph Stack["Stack"]
+    direction TB
+    P["pobj"]
+    W["weakPobj"]
+  end
+  subgraph Heap["Heap"]
+    direction TB
+    O1["Person object"]
+    O2["Person object<br/>(deleted by GC)"]:::bad
+  end
+  P -->|"strong reference<br/>GC cannot delete"| O1
+  W -.->|"weak reference<br/>GC deletes at next run"| O2
+  classDef bad fill:#ffdede,stroke:#cc0000,color:#333

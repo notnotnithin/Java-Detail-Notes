@@ -1,0 +1,4 @@
+flowchart TD
+  C["Concurrency can be achieved using"]
+  C --> L["Lock based mechanism<br/>synchronized, ReentrantLock, StampedLock, ReadWriteLock, Semaphore"]
+  C --> F["Lock free mechanism<br/>CAS operation (Compare-and-Swap)<br/>AtomicInteger, AtomicBoolean, AtomicLong, AtomicReference"]

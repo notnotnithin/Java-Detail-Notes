@@ -1,0 +1,7 @@
+flowchart TD
+  T["try { code that can throw }"] -->|"no exception"| F["finally { always runs: close resources, log }"]
+  T -->|"exception"| C["catch (SpecificException e) { handle }"]
+  C --> F
+  F --> N["continue after the try statement"]
+  W["finally does not run only if the JVM dies:<br/>out of memory, system shut down, process killed"]:::bad
+  classDef bad fill:#ffdede,stroke:#cc0000,color:#333

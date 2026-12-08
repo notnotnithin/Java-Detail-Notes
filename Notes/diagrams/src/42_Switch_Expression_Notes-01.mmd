@@ -1,0 +1,6 @@
+flowchart LR
+  A1["1. one case per line"] --> B1["case A, B, C"]
+  A2["2. fall through by default"] --> B2["case L -#gt; ... (no break)"]
+  A3["3. no value returned"] --> B3["switch as an expression, yield for blocks"]
+  A4["4. no exhaustiveness check"] --> B4["compiler forces all cases or default"]
+  A5["5. all cases share one scope"] --> B5["each case -#gt; is its own scope"]

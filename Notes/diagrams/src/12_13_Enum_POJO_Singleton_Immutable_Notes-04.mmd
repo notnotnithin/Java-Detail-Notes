@@ -1,0 +1,8 @@
+flowchart TD
+  S["Singleton ways"]
+  S --> E["Eager: object created at class load<br/>simple, thread safe, but created even if never used"]
+  S --> L["Lazy: created on first getInstance()<br/>not thread safe: two threads can create two objects"]
+  S --> B["Bill Pugh: object inside private static nested class<br/>loaded only when getInstance() refers to it"]
+  S --> N["Enum singleton: enum INSTANCE<br/>constructor is private, one object per JVM"]
+  L --> SY["synchronized getInstance()<br/>safe but slow: every call locks"]
+  L --> D["Double checked locking + volatile<br/>locks only the first time"]

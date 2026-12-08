@@ -1,0 +1,12 @@
+flowchart LR
+  O["Outside code"]
+  subgraph Dog["class Dog"]
+    SC["public setColour()"]
+    GC["public getColour()"]
+    F["private String colour"]
+  end
+  O -->|"setColour(black)"| SC
+  O -->|"getColour()"| GC
+  SC --> F
+  GC --> F
+  O -.-x|"direct access not allowed"| F

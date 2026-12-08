@@ -1,0 +1,6 @@
+flowchart TD
+  T["Types of functional interface<br/>(package java.util.function)"]
+  T --> C["Consumer#lt;T#gt;<br/>void accept(T t)<br/>takes one input, returns nothing"]
+  T --> S["Supplier#lt;T#gt;<br/>T get()<br/>takes no input, returns a result"]
+  T --> F["Function#lt;T, R#gt;<br/>R apply(T t)<br/>takes one argument, processes it, returns a result"]
+  T --> P["Predicate#lt;T#gt;<br/>boolean test(T t)<br/>takes one argument, returns boolean"]

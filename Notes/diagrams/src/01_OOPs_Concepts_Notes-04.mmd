@@ -1,0 +1,12 @@
+flowchart LR
+  subgraph H["Hierarchical"]
+    HA["Class A"] --> HB["Class B"]
+    HA --> HC["Class C"]
+  end
+  subgraph M["Multilevel"]
+    MA["Class A"] --> MB["Class B"] --> MC["Class C"]
+  end
+  subgraph S["Single"]
+    SA["Class A"] --> SB["Class B"]
+  end
+  H ~~~ M ~~~ S

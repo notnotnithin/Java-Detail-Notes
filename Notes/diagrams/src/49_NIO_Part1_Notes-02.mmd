@@ -1,0 +1,8 @@
+flowchart TD
+  subgraph Z["NIO zero-copy: transferTo"]
+    Z1["JVM transferTo(destination)"] --> Z2["OS reads disk into kernel buffer"] --> Z3["OS sends to socket buffer"] --> Z4["destination (JVM bypassed)"]
+  end
+  subgraph T["Traditional stream: file to destination"]
+    T1["JVM read(path)"] --> T2["OS reads disk into kernel buffer"] --> T3["data copied to JVM buffer (heap or native)"] --> T4["JVM write() to socket buffer"] --> T5["destination"]
+  end
+  Z ~~~ T

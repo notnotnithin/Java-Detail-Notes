@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph CO["Composition: part dies with the whole"]
+    direction TB
+    H["House"] ==> R["Room"]
+  end
+  subgraph AG["Aggregation: both live on their own"]
+    direction TB
+    SC["School"] -.-> T["Teacher"]
+  end
+  D["Dog"] -->|"is-a (inheritance)"| An["Animal"]
+  S2["School"] -->|"has-a"| St["Students"]
+  Bk["Bike"] -->|"has-a"| E["Engine"]
+  CO ~~~ AG

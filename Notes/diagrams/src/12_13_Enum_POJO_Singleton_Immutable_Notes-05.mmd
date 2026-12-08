@@ -1,0 +1,4 @@
+flowchart LR
+  M["MyImmutableClass (final)<br/>private final name<br/>private final petNameList"] -->|"getPetNameList()<br/>returns a copy"| A["new ArrayList(petNameList)"]
+  C["caller adds hello to the copy"] --> A
+  M -.-|"original list is untouched<br/>[sj, pj]"| A

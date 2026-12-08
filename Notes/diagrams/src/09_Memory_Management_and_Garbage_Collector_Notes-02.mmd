@@ -1,0 +1,7 @@
+flowchart TD
+  A["1. main() starts<br/>stack holds: primitiveVariable1, personObj, stringLiteral, memObj"]
+  B["2. memoryManagementTest() is called<br/>stack adds its own block: personObj2, stringLiteral2, stringLiteral3"]
+  C["3. closing bracket of memoryManagementTest<br/>its block is popped (LIFO), heap objects stay"]
+  D["4. closing bracket of main()<br/>stack is empty, no references left"]
+  E["5. objects are still in the heap<br/>unreferenced, so the Garbage Collector deletes them"]
+  A --> B --> C --> D --> E

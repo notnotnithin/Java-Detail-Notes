@@ -1,0 +1,9 @@
+flowchart TD
+  subgraph OV["Overriding: same signature in child"]
+    A["class A: getEngine() returns 1"] --> B["class B extends A: getEngine() returns 2"]
+  end
+  subgraph OL["Overloading: same name, different parameters"]
+    S1["doSum(int a, int b)"]
+    S2["doSum(int a, int b, int c)"]
+  end
+  OV ~~~ OL
