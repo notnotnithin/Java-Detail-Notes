@@ -242,6 +242,8 @@ public class VariableKinds {
 - `100.001` → `1.00001 × 2^2` (since the base is binary, moving the point 2 places left adds 2 as the power of 2).
 
 **Step 3 – add the bias to the exponent**
+- The bias for a standard 32-bit single-precision float (IEEE 754) is 127.
+- Formula: Bias = \(2^{e-1} - 1\), where e = 8 exponent bits (2⁸⁻¹ - 1 = 128 - 1 = 127).
 - The bias for float is **127**, so exponent = 127 + 2 = **129**. Mantissa = `00001`.
 
 **Step 4 – fill in the bits**
