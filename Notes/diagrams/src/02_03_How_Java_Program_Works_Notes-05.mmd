@@ -1,0 +1,11 @@
+flowchart TD
+  R["java Hello"] -->|"OS starts a new process"| L["Java launcher<br/>loads the JVM (libjvm) into the process"]
+  L --> CL["Class loader<br/>load → link (verify, prepare, resolve) → initialize"]
+  CL --> M["main() runs on the main thread"]
+  M --> I["Interpreter<br/>executes bytecode one instruction at a time"]
+  I -->|"method becomes hot"| J["JIT compiler (C1 / C2)<br/>compiles it to native machine code"]
+  J --> CC["Code cache<br/>later calls jump straight here"]
+  I -->|"code that is not hot yet"| CPU["CPU runs machine code"]:::hl
+  CC --> CPU
+  CPU -->|"main ends and<br/>no non-daemon threads are left"| X["JVM shuts down, process exits"]
+  classDef hl fill:#ffe8a3,stroke:#8a6d00,color:#333
