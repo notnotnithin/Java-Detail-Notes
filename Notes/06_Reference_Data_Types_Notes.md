@@ -48,6 +48,25 @@ The `new` keyword allocates a memory block (the object) and the variable's name 
 
 In Java, **everything is pass by value**. With the help of reference variables we achieve the functionality of pointers in C++ (what is copied is the reference value).
 
+**What "pass by value" means:** when you call a method, Java **copies** each argument and gives the method the **copy**, never the caller's variable itself. What gets copied depends on what the variable holds:
+
+- **Primitive variable** (`int`, `double`, `boolean`, …): it holds the value itself, so the **value** is copied. The method can change its copy, but the caller's variable stays the same.
+- **Reference variable** (objects, arrays, `String`, …): it holds a **reference** (the address of the object on the heap), so the **reference** is copied. Now the caller's variable and the method's parameter are two references pointing to the **same object**:
+  - Changing the **object** through the copy (`e.empId = 99`) **is visible** to the caller, because there is only one object.
+  - Re-pointing the **copy** to a new object (`e = new Employee()`) **is not visible** to the caller, because only the method's copy of the reference changes.
+
+So Java has **no pass by reference** (like C++'s `int &x`): a method can never make the caller's variable point to a different object. Reference variables give us pointer-like behaviour, but without pointer arithmetic.
+
+```java
+static void addOne(int x) {
+    x = x + 1;                   // changes only the copy
+}
+
+int n = 5;
+addOne(n);
+System.out.println(n);           // 5 (the primitive value was copied)
+```
+
 ```java
 public class PassByValueDemo {
     static class Employee { int empId; }
