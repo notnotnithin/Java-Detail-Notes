@@ -411,6 +411,77 @@ So in this the object will be created only when someone calls the provided metho
 
 **Disadvantage:** if two threads try to get the object at the same time, the object is null and hence two objects will be created.
 
+**Why two objects? Isn't the same object shared?** Yes, **once the object exists**, every thread gets the same one. The problem happens only on the **very first call**, while `conObject` is still `null`.
+
+`getInstance()` does its job in **two separate steps**:
+
+```java
+if (conObject == null) {             // step 1: CHECK
+    conObject = new DBConnection();  // step 2: CREATE
+}
+```
+
+The CPU can pause a thread **between step 1 and step 2** and let another thread run. Here is what can happen:
+
+| Time | Thread T1 | Thread T2 | `conObject` |
+|---|---|---|---|
+| 1 | checks: is it `null`? → **yes** | | `null` |
+| 2 | *(paused before creating)* | checks: is it `null`? → **yes** | still `null` |
+| 3 | | creates object **A** | A |
+| 4 | continues and creates object **B** (it already passed the check at time 1, so it does not check again) | | B |
+| 5 | gets **B** | gets **A** | |
+
+At time 2, T2 sees `null` because T1 hasn't created anything yet. So **both** threads pass the check, and **both** create an object. Now two objects exist and the singleton is broken. (If the constructor opens a database connection, two connections are opened.)
+
+**Proof:** two threads call `getInstance()` at the same time. A short `sleep` in the constructor makes the gap between check and create bigger, so the problem is easy to see:
+
+```java
+public class RaceDemo {
+    static class DBConnection {
+        private static DBConnection conObject;
+
+        private DBConnection() {
+            try { Thread.sleep(100); } catch (InterruptedException e) { }   // creating takes some time
+        }
+
+        public static DBConnection getInstance() {
+            if (conObject == null) {
+                conObject = new DBConnection();
+            }
+            return conObject;
+        }
+    }
+
+    public static void main(String[] args) throws Exception {
+        DBConnection[] got = new DBConnection[2];
+        Thread t1 = new Thread(() -> got[0] = DBConnection.getInstance());
+        Thread t2 = new Thread(() -> got[1] = DBConnection.getInstance());
+        t1.start(); t2.start();
+        t1.join();  t2.join();
+
+        System.out.println("T1 got: " + got[0]);
+        System.out.println("T2 got: " + got[1]);
+        System.out.println("Same object? " + (got[0] == got[1]));
+    }
+}
+```
+
+Output (from a real run):
+
+```
+T1 got: RaceDemo$DBConnection@6b95977
+T2 got: RaceDemo$DBConnection@8bcc55f
+Same object? false
+```
+
+Two different hash codes = two different objects.
+
+This kind of bug is called a **race condition** (here, a **check-then-act** race): two threads "race" through the same check before either one finishes. The next two ways fix it:
+- **4.3 Synchronized method:** only one thread can be inside `getInstance()` at a time, so check and create happen together.
+- **4.4 Double checked locking:** checks again **inside** the lock, so the second thread sees the object is already created and does not create another one.
+
+**In simple words:** after the object is created, all threads share it. But at the very start, two threads can both see "no object yet" before either has made one, so both make one.
+
 ### 4.3 Synchronized method
 
 It is used to overcome the problem of lazy initialization where two objects might be created if two threads try to get the object for the first time.
