@@ -722,12 +722,23 @@ public class Main {
 
 ![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-06.png)
 
-All the examples below use these 3 classes:
+All the examples below use these classes:
 
 ```java
 class Vehicle { }
 class Bus extends Vehicle { }
 class Car extends Vehicle { }
+class MiniBus extends Bus { }
+class DoubleDecker extends Bus { }
+```
+
+```
+Object
+  └── Vehicle
+        ├── Car
+        └── Bus
+              ├── MiniBus
+              └── DoubleDecker
 ```
 
 ### 11.1 The problem: a `List<Bus>` is NOT a `List<Vehicle>`
@@ -780,6 +791,13 @@ We want **one method** that can work with a `List<Bus>`, a `List<Car>` and a `Li
 
 Because the compiler does not know the real type, it only allows operations that are **safe for every type `?` could possibly be**. Every rule below follows from this one idea.
 
+**Two different things, don't mix them up:**
+
+1. The bound (`extends Bus` / `super Bus`) tells you **which lists can be passed** to the method.
+2. What you can **add** is a separate question, answered by one test:
+
+> **The add test:** list every type of list that could have been passed. An object can be added **only if it fits in every one of those lists**. If it fails in even one, the compiler blocks it.
+
 ### 11.3 `? extends Vehicle`: the list GIVES you Vehicles (read)
 
 `List<? extends Vehicle>` means: a list of `Vehicle`, **or** of any child of `Vehicle` (`Bus`, `Car`, ...).
@@ -825,13 +843,17 @@ printAll(vehicleList);   // ✅ List<Vehicle>
 
 **Adding a `Car` is NOT allowed.** The list might really be a `List<Bus>`.
 
+**Adding a `Vehicle` is NOT allowed either**, even though `Vehicle` is a parent of `Bus`. The list might really be a `List<Bus>`, and a plain `Vehicle` is not a `Bus`. (`? super Bus` means the **list** can be of a parent type. The **objects** you add must still be a `Bus` or a child of `Bus`.)
+
 **Reading gives you only `Object`.** The list might be a `List<Object>` that holds strings, numbers, anything. The only type that is guaranteed is `Object`.
 
 ```java
 static void addTwoBuses(List<? super Bus> list) {
     list.add(new Bus());                  // ✅ a Bus fits in List<Bus>, List<Vehicle> and List<Object>
     list.add(new Bus());
+    list.add(new MiniBus());              // ✅ a MiniBus IS-A Bus, so it fits too
     // list.add(new Car());               // ❌ compile error: the list might be a List<Bus>
+    // list.add(new Vehicle());           // ❌ compile error: the list might be a List<Bus>
     Object first = list.get(0);           // ✅ read, but only as Object
     // Bus b = list.get(0);               // ❌ compile error: it might not be a Bus
 }
@@ -852,7 +874,55 @@ printObj.setPrintValues(objList);       // ✅
 
 **Think of it as:** a box that can hold "buses or anything more general". You can always **put in** a bus. When you **take out**, you only know it is "some object".
 
-### 11.5 `?` (unbounded): any list, read as `Object`
+### 11.5 Same bound, side by side: `? extends Bus` vs `? super Bus`
+
+- `List<? extends Bus>` → the list passed in is `List<Bus>` or a list of a **child** of `Bus` (`List<MiniBus>`, `List<DoubleDecker>`).
+- `List<? super Bus>` → the list passed in is `List<Bus>` or a list of a **parent** of `Bus` (`List<Vehicle>`, `List<Object>`).
+
+Now apply the add test to each.
+
+**`List<? extends Bus>`: why you CANNOT add anything**
+
+The method might have received any of these:
+
+| List actually passed | Can it hold a `Bus`? | Can it hold a `MiniBus`? |
+|---|---|---|
+| `List<Bus>` | ✅ | ✅ |
+| `List<MiniBus>` | ❌ (a plain Bus is not a MiniBus) | ✅ |
+| `List<DoubleDecker>` | ❌ | ❌ (a MiniBus is not a DoubleDecker) |
+
+No object fits in **every** row, so Java blocks every add (only `null` is allowed). A parent like `Vehicle` fails in every row, so it can't be added either.
+
+**Reading is safe:** in every row, whatever is inside **is a `Bus`**, so `Bus b = list.get(0);` works.
+
+```java
+static void readBuses(List<? extends Bus> list) {
+    Bus b = list.get(0);         // ✅ everything inside is at least a Bus
+    // list.add(new Bus());      // ❌ the list might be a List<MiniBus>
+    // list.add(new MiniBus());  // ❌ the list might be a List<DoubleDecker>
+    // list.add(new Vehicle());  // ❌ a Vehicle fits in none of them
+}
+```
+
+**`List<? super Bus>`: why you CAN add a Bus**
+
+The method might have received any of these:
+
+| List actually passed | Can it hold a `Bus`? | Can it hold a `MiniBus`? | Can it hold a `Vehicle`? |
+|---|---|---|---|
+| `List<Bus>` | ✅ | ✅ | ❌ |
+| `List<Vehicle>` | ✅ | ✅ | ✅ |
+| `List<Object>` | ✅ | ✅ | ✅ |
+
+`Bus` and `MiniBus` fit in **every** row, so Java allows adding them. `Vehicle` fails in the first row, so it is blocked.
+
+**Reading gives only `Object`:** the list might be a `List<Object>` holding anything, so `Object` is the only type Java can promise.
+
+**In one line each:**
+- `? extends Bus`: the list could be **narrower** than `Bus` (e.g. MiniBus-only), so nothing is safe to add. Everything inside is a Bus, so **read**.
+- `? super Bus`: the list is **at least as wide** as `Bus`, so a Bus always fits. **Add** a Bus (or its children), but read only as `Object`.
+
+### 11.6 `?` (unbounded): any list, read as `Object`
 
 `List<?>` accepts a list of **any** type. Mostly used when my method only needs what the `Object` class provides (`toString()`, `equals()`, `hashCode()`) or list methods that don't care about the type (`size()`, `isEmpty()`, `clear()`).
 
@@ -867,7 +937,7 @@ printAll(List.of(1, 2, 3));       // ✅ List<Integer>
 printAll(List.of("a", "b"));      // ✅ List<String>
 ```
 
-### 11.6 Which one should I use? The PECS rule
+### 11.7 Which one should I use? The PECS rule
 
 **PECS = Producer `extends`, Consumer `super`.**
 
@@ -888,16 +958,17 @@ static <T> void copy(List<? extends T> src, List<? super T> dest) {
 copy(busList, vehicleList);   // ✅ T = Bus: read Buses from busList, add them into vehicleList
 ```
 
-### 11.7 Summary table
+### 11.8 Summary table
 
 | Wildcard | Which lists can be passed | Reading gives you | You can add |
 |---|---|---|---|
 | `List<? extends Vehicle>` | `Vehicle`, `Bus`, `Car` | `Vehicle` | nothing (only `null`) |
-| `List<? super Bus>` | `Bus`, `Vehicle`, `Object` | `Object` only | `Bus` (and its children) |
+| `List<? extends Bus>` | `Bus`, `MiniBus`, `DoubleDecker` | `Bus` | nothing (only `null`) |
+| `List<? super Bus>` | `Bus`, `Vehicle`, `Object` | `Object` only | `Bus` (and its children, e.g. `MiniBus`) |
 | `List<?>` | any | `Object` only | nothing (only `null`) |
 | `List<Vehicle>` (no wildcard) | only `Vehicle` | `Vehicle` | any `Vehicle` |
 
-### 11.8 Wildcard vs generic type parameter
+### 11.9 Wildcard vs generic type parameter
 
 A question arises: can't we use a generic type parameter in place of wildcards to achieve the functionality? Let's create one wildcard method and one generic type method:
 
