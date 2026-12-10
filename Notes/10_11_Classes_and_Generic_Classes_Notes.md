@@ -718,69 +718,186 @@ public class Main {
 
 - **Upper bounded wildcard:** `<? extends UpperBoundClassName>`, i.e. the class name and below.
 - **Lower bounded wildcard:** `<? super LowerBoundClassName>`, i.e. the class name and above.
-- **Unbounded wildcard:** `<?>`, only you can read.
+- **Unbounded wildcard:** `<?>`, any type, but you can only read (as `Object`).
 
 ![Diagram](https://raw.githubusercontent.com/notnotnithin/Java-Detail-Notes/main/Notes/diagrams/10_11_Classes_and_Generic_Classes_Notes-06.png)
 
-**Why do we need them?** Say I have a `Vehicle` class and `Bus`, `Car` are extending it:
+All the examples below use these 3 classes:
 
 ```java
-public class Main {
-    public static void main(String args[]) {
-        List<Vehicle> vehicleList = new ArrayList<>();
-        vehicleList.add(new Bus());
-        vehicleList.add(new Car());
+class Vehicle { }
+class Bus extends Vehicle { }
+class Car extends Vehicle { }
+```
 
-        List<Bus> busList = new ArrayList<>();
+### 11.1 The problem: a `List<Bus>` is NOT a `List<Vehicle>`
 
-        vehicleList = busList;        // NO
-        busList = vehicleList;        // NO
+For normal objects, a child can go where the parent is expected, because a `Bus` **IS-A** `Vehicle`:
 
-        Vehicle vehicleOb = new Vehicle();
-        Bus busObj = new Bus();
-        vehicleOb = busObj;           // ok
+```java
+Vehicle vehicleOb = new Vehicle();
+Bus busObj = new Bus();
+vehicleOb = busObj;           // ok
+```
+
+But for lists (and every generic type) this does **not** work:
+
+```java
+List<Vehicle> vehicleList = new ArrayList<>();
+List<Bus> busList = new ArrayList<>();
+
+vehicleList = busList;        // NO: List<Bus> cannot be converted to List<Vehicle>
+busList = vehicleList;        // NO
+```
+
+**Why does Java forbid it? Imagine it were allowed:**
+
+```java
+List<Bus> busList = new ArrayList<>();
+List<Vehicle> vehicleList = busList;   // imagine Java allowed this (both now point to the SAME list)
+vehicleList.add(new Car());            // fine for a List<Vehicle>: a Car is a Vehicle
+Bus bus = busList.get(0);              // BOOM: busList now contains a Car, not a Bus!
+```
+
+A bus-only list would secretly contain a car. To make this impossible, Java says: **even though `Bus` is a child of `Vehicle`, `List<Bus>` is NOT a child of `List<Vehicle>`.** They are two unrelated types.
+
+- `busList = vehicleList` is invalid because a `vehicleList` may already contain cars, and `busList` must contain only buses.
+- `vehicleList = busList` is invalid because through `vehicleList` you could add a car into what is really a bus list (the "BOOM" above).
+
+**The pain this causes:**
+
+```java
+static void printAll(List<Vehicle> vehicles) { ... }
+
+printAll(busList);   // compile error, even though every Bus is a Vehicle!
+```
+
+We want **one method** that can work with a `List<Bus>`, a `List<Car>` and a `List<Vehicle>`. **Wildcards solve this.**
+
+### 11.2 One idea to remember first: what `?` means
+
+`?` means **"a list of some specific type, but I don't know which one."**
+
+Because the compiler does not know the real type, it only allows operations that are **safe for every type `?` could possibly be**. Every rule below follows from this one idea.
+
+### 11.3 `? extends Vehicle`: the list GIVES you Vehicles (read)
+
+`List<? extends Vehicle>` means: a list of `Vehicle`, **or** of any child of `Vehicle` (`Bus`, `Car`, ...).
+
+| You pass | Allowed? |
+|---|---|
+| `List<Vehicle>` | ✅ |
+| `List<Bus>` | ✅ |
+| `List<Car>` | ✅ |
+| `List<Object>` | ❌ (`Object` is above `Vehicle`) |
+
+**Reading is allowed.** Whatever the list really is (`List<Bus>`, `List<Car>` or `List<Vehicle>`), every element in it **IS-A** `Vehicle`. So taking an element out as a `Vehicle` is always safe.
+
+**Adding is NOT allowed** (except `null`). The list might really be a `List<Car>`. If you could add a `Bus`, a car list would contain a bus. The compiler does not know which list it is, so it refuses every add.
+
+```java
+static void printAll(List<? extends Vehicle> vehicles) {
+    for (Vehicle v : vehicles) {          // ✅ read: every element is at least a Vehicle
+        System.out.println(v);
     }
+    // vehicles.add(new Bus());           // ❌ compile error: the list might be a List<Car>
 }
+
+printAll(busList);       // ✅ List<Bus>
+printAll(carList);       // ✅ List<Car>
+printAll(vehicleList);   // ✅ List<Vehicle>
 ```
 
-Both of the above list assignments are invalid because lists are different from objects.
-- `busList = vehicleList` is invalid because in `busList` we can store only objects of type `Bus`.
-- `vehicleList = busList` is invalid because in `vehicleList` we can store both bus and car objects, while `busList` can contain only bus objects. Hence it is invalid.
+**Think of it as:** a box labelled "some kind of vehicle". You can safely **take out** vehicles. You cannot **put in** anything, because you don't know if it is the bus box or the car box.
 
-So here **wildcards** can help us:
+### 11.4 `? super Bus`: the list TAKES your Buses (write)
+
+`List<? super Bus>` means: a list of `Bus`, **or** of any parent of `Bus` (`Vehicle`, `Object`).
+
+| You pass | Allowed? |
+|---|---|
+| `List<Bus>` | ✅ |
+| `List<Vehicle>` | ✅ |
+| `List<Object>` | ✅ |
+| `List<Car>` | ❌ (`Car` is not `Bus` or above it) |
+
+**Adding a `Bus` is allowed.** Whatever the list really is (`List<Bus>`, `List<Vehicle>` or `List<Object>`), a `Bus` fits in it. So adding a `Bus` (or a child of `Bus`) is always safe.
+
+**Adding a `Car` is NOT allowed.** The list might really be a `List<Bus>`.
+
+**Reading gives you only `Object`.** The list might be a `List<Object>` that holds strings, numbers, anything. The only type that is guaranteed is `Object`.
 
 ```java
-public class Print {
-    public void setPrintValues(List<? extends Vehicle> vehicleList) {
-    }
+static void addTwoBuses(List<? super Bus> list) {
+    list.add(new Bus());                  // ✅ a Bus fits in List<Bus>, List<Vehicle> and List<Object>
+    list.add(new Bus());
+    // list.add(new Car());               // ❌ compile error: the list might be a List<Bus>
+    Object first = list.get(0);           // ✅ read, but only as Object
+    // Bus b = list.get(0);               // ❌ compile error: it might not be a Bus
 }
+
+addTwoBuses(busList);       // ✅ List<Bus>
+addTwoBuses(vehicleList);   // ✅ List<Vehicle>
+addTwoBuses(objectList);    // ✅ List<Object>
 ```
 
-We have used an upper-bounded wildcard. Therefore we can pass `Vehicle` and its child classes:
+The same works with `Vehicle` as the bound. `List<? super Vehicle>` accepts `List<Vehicle>` and `List<Object>`. Since `Vehicle` isn't inheriting anything, `Object` is the only type above it:
 
 ```java
-Print printObj = new Print();
-printObj.setPrintValues(busList);        // List<Bus>     allowed
-printObj.setPrintValues(vehicleList);    // List<Vehicle> allowed
-```
+public void setPrintValues(List<? super Vehicle> vehicleList) { }
 
-**Lower bounded wildcard:**
-
-```java
-public class Print {
-    public void setPrintValues(List<? super Vehicle> vehicleList) {
-    }
-}
-```
-
-Now we can pass `Vehicle` and its superclass types. Since `Vehicle` isn't inheriting anything, `Object` can be used along with `Vehicle`.
-
-```java
 List<Object> objList = new ArrayList<>();
-printObj.setPrintValues(objList);
+printObj.setPrintValues(objList);       // ✅
 ```
 
-### Wildcard vs generic type parameter
+**Think of it as:** a box that can hold "buses or anything more general". You can always **put in** a bus. When you **take out**, you only know it is "some object".
+
+### 11.5 `?` (unbounded): any list, read as `Object`
+
+`List<?>` accepts a list of **any** type. Mostly used when my method only needs what the `Object` class provides (`toString()`, `equals()`, `hashCode()`) or list methods that don't care about the type (`size()`, `isEmpty()`, `clear()`).
+
+```java
+public static void printAll(List<?> list) {
+    for (Object o : list) {
+        System.out.println(o);        // can read as Object, cannot add anything (except null)
+    }
+}
+
+printAll(List.of(1, 2, 3));       // ✅ List<Integer>
+printAll(List.of("a", "b"));      // ✅ List<String>
+```
+
+### 11.6 Which one should I use? The PECS rule
+
+**PECS = Producer `extends`, Consumer `super`.**
+
+- The list **produces** (gives) items to your method? Use `? extends T`.
+- The list **consumes** (takes) items from your method? Use `? super T`.
+- Both read and write? Use a plain `List<T>`, no wildcard.
+
+The classic example is copying. The JDK's own `Collections.copy` is written exactly like this:
+
+```java
+//                      source: gives items    destination: takes items
+static <T> void copy(List<? extends T> src, List<? super T> dest) {
+    for (T item : src) {
+        dest.add(item);
+    }
+}
+
+copy(busList, vehicleList);   // ✅ T = Bus: read Buses from busList, add them into vehicleList
+```
+
+### 11.7 Summary table
+
+| Wildcard | Which lists can be passed | Reading gives you | You can add |
+|---|---|---|---|
+| `List<? extends Vehicle>` | `Vehicle`, `Bus`, `Car` | `Vehicle` | nothing (only `null`) |
+| `List<? super Bus>` | `Bus`, `Vehicle`, `Object` | `Object` only | `Bus` (and its children) |
+| `List<?>` | any | `Object` only | nothing (only `null`) |
+| `List<Vehicle>` (no wildcard) | only `Vehicle` | `Vehicle` | any `Vehicle` |
+
+### 11.8 Wildcard vs generic type parameter
 
 A question arises: can't we use a generic type parameter in place of wildcards to achieve the functionality? Let's create one wildcard method and one generic type method:
 
@@ -811,16 +928,7 @@ printObj.computeList1(wildCardIntegerSourceList, wildCardIntegerDestinationList)
 
 Since `computeList1` is a generic method and it needs the same types as parameters, there is a compilation error in case of different types.
 
-### Unbounded wildcard
-Mostly used when my method can work on the methods provided by the `Object` class.
-
-```java
-public static void printAll(List<?> list) {
-    for (Object o : list) {
-        System.out.println(o);        // can read as Object, cannot add anything (except null)
-    }
-}
-```
+**In simple words:** a `List<Bus>` is not a `List<Vehicle>`, otherwise someone could sneak a `Car` into the bus list. Wildcards let one method accept a whole family of lists, safely. Use `? extends` when you only **read** from the list (you get the bound type out, you can't add). Use `? super` when you only **write** into it (you can add the bound type, you read only `Object`). Use `?` when the type doesn't matter at all.
 
 ## 12. Type erasure
 
